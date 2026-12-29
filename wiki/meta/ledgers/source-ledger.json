@@ -1,0 +1,1936 @@
+{
+  "generated_at": "2026-12-29T17:12:41Z",
+  "schema": "claude-obsidian.source-ledger.v1",
+  "sources": {
+    "src-02b18bac366959b0cec9": {
+      "authority": "primary",
+      "content_kind": "code",
+      "content_sha256": "3c67a1dfdb1f9f3dc21d73e4160cbfda84c11eb59f702144fc959a630532f6cb",
+      "independence_key": "win11 notes",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/3c67a1dfdb1f9f3dc21d73e4160cbfda84c11eb59f702144fc959a630532f6cb.txt"
+      },
+      "pages": [
+        "wiki/concepts/Running Windows programs from Linux.md",
+        "wiki/sources/win11 notes.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "win11/wsl/tools/vm"
+    },
+    "src-06860cc750ac9ecac22f": {
+      "authority": "primary",
+      "content_kind": "code",
+      "content_sha256": "01cac1a15184f246213a152a512f572a4e03bb939f7a06bea44a452ace4ce32a",
+      "independence_key": "UVR session",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/01cac1a15184f246213a152a512f572a4e03bb939f7a06bea44a452ace4ce32a.sh"
+      },
+      "pages": [
+        "wiki/concepts/Tkinter with uv's Python.md",
+        "wiki/sources/UVR session.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "uvr.sh"
+    },
+    "src-06ae7337e7da7a85ce32": {
+      "authority": "official",
+      "content_kind": "document",
+      "content_sha256": "7a957fc23c6106b7ebbcc0a8a37182ddd917ae2c80f21f88757df7c28df65895",
+      "independence_key": "de4dotEx upstream",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/7a957fc23c6106b7ebbcc0a8a37182ddd917ae2c80f21f88757df7c28df65895.md"
+      },
+      "pages": [
+        "wiki/entities/de4dotEx.md",
+        "wiki/sources/de4dotEx README.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "de4dotEx/README.md"
+    },
+    "src-0a27da100ab3c7c426ad": {
+      "authority": "primary",
+      "content_kind": "code",
+      "content_sha256": "d53725c5e4dc9892617f1c92e3a951fbfa88436cf8f6d69fc747d4f1f557285c",
+      "independence_key": "claude-hud-wrap repo",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/d53725c5e4dc9892617f1c92e3a951fbfa88436cf8f6d69fc747d4f1f557285c.mjs"
+      },
+      "pages": [
+        "wiki/entities/claude-hud-wrap.md",
+        "wiki/sources/claude-hud-wrap repo.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "claude-hud-wrap/options.mjs"
+    },
+    "src-131b5cf8b8610f87c230": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "ee7d70d379fe964ab2a6504ed4d62518815a685dbe78fcadc8aea7201f2a28b6",
+      "independence_key": "recompilation notes",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/ee7d70d379fe964ab2a6504ed4d62518815a685dbe78fcadc8aea7201f2a28b6.md"
+      },
+      "pages": [
+        "wiki/entities/God of War PC port.md",
+        "wiki/sources/Recompilation notes.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "re/recomp/README.md"
+    },
+    "src-1790b4d156631a997852": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "1c8e7926fdd9c8c8cc6d49181675bd0f5eacef81ff26be838e69a81d0739d7fa",
+      "independence_key": "win11 notes",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/1c8e7926fdd9c8c8cc6d49181675bd0f5eacef81ff26be838e69a81d0739d7fa.md"
+      },
+      "pages": [
+        "wiki/concepts/Nested virtualization in WSL.md",
+        "wiki/concepts/Running Windows programs from Linux.md",
+        "wiki/sources/win11 notes.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "win11/wsl/README.md"
+    },
+    "src-1867a99dae491785daa8": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "f7c405d46f7733ba754dde1afa1d04ffce8c132f5f6d63b56ff7c88c2cf97c2d",
+      "independence_key": "ue5cedumper notes",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/f7c405d46f7733ba754dde1afa1d04ffce8c132f5f6d63b56ff7c88c2cf97c2d.md"
+      },
+      "pages": [
+        "wiki/concepts/Building Windows C++ on Linux.md",
+        "wiki/concepts/Reading Blueprint logic.md",
+        "wiki/concepts/usmap file.md",
+        "wiki/entities/UE5CEDumper.md",
+        "wiki/entities/Unreal helper scripts.md",
+        "wiki/sources/UE5CEDumper notes.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "ue5cedumper/NOTES.md"
+    },
+    "src-275ea7242c17c74cfad0": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "d24c5871598e73aa5e534684c2558421ff740344fedde4da5af184599ecb5760",
+      "independence_key": "recompilation notes",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/d24c5871598e73aa5e534684c2558421ff740344fedde4da5af184599ecb5760.md"
+      },
+      "pages": [
+        "wiki/entities/God of War PC port.md",
+        "wiki/sources/Recompilation notes.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "re/recomp/ps2/gow-pc-port/NOTES.md"
+    },
+    "src-2d7682d88c673f6bdb25": {
+      "authority": "primary",
+      "content_kind": "code",
+      "content_sha256": "c985f9599b8ffd2f024ba271af037568883c74c17e59fd72c8d9ff76bff29b55",
+      "independence_key": "win11 notes",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/c985f9599b8ffd2f024ba271af037568883c74c17e59fd72c8d9ff76bff29b55.sh"
+      },
+      "pages": [
+        "wiki/concepts/Running Windows programs from Linux.md",
+        "wiki/sources/win11 notes.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "win11/vmtest/tools/vmrun.sh"
+    },
+    "src-2f2b253e699e524ee1ad": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "5a6a5c1d5a9b6f15ea12113cf259baf7381cd933377d5c5585ffa0d5c3940827",
+      "independence_key": "win11 notes",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/5a6a5c1d5a9b6f15ea12113cf259baf7381cd933377d5c5585ffa0d5c3940827.md"
+      },
+      "pages": [
+        "wiki/concepts/Running Windows programs from Linux.md",
+        "wiki/sources/win11 notes.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "win11/vmtest/ISSUES.md"
+    },
+    "src-2fc4e31235be914a4b4b": {
+      "authority": "primary",
+      "content_kind": "code",
+      "content_sha256": "0ed5cd5f9f19c3820e99fa0d5fc92c1a72529fb6d9462d06d2a32be8451baf7e",
+      "independence_key": "win11 notes",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/0ed5cd5f9f19c3820e99fa0d5fc92c1a72529fb6d9462d06d2a32be8451baf7e.sh"
+      },
+      "pages": [
+        "wiki/concepts/Running Windows programs from Linux.md",
+        "wiki/sources/win11 notes.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "win11/wsl/tools/vm-setup.sh"
+    },
+    "src-3290e0451c0ff3f784e4": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "0513880166a6101390a370cbf002f7a2064b38faca820bafb65c319ad837823f",
+      "independence_key": "ue5cedumper notes",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/0513880166a6101390a370cbf002f7a2064b38faca820bafb65c319ad837823f.md"
+      },
+      "pages": [
+        "wiki/sources/UE5CEDumper notes.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "ue5cedumper/CLAUDE.md"
+    },
+    "src-385677d03a1c27dc9c01": {
+      "authority": "primary",
+      "content_kind": "code",
+      "content_sha256": "ece56f28c280049c727b555fe00ec2f98fcb8041ee90bcee80af361df84da8b6",
+      "independence_key": "extreme-injector repo",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/ece56f28c280049c727b555fe00ec2f98fcb8041ee90bcee80af361df84da8b6.cs"
+      },
+      "pages": [
+        "wiki/concepts/Executable self-check.md",
+        "wiki/sources/extreme-injector repo.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "extreme-injector/tests/callcheck.cs"
+    },
+    "src-3956832676c1899d09bf": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "c7e8319f14f07f7b9cea05db3c71ce1c29f01761b53f73e45c42b1b200bec36c",
+      "independence_key": "claude-hud-wrap repo",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/c7e8319f14f07f7b9cea05db3c71ce1c29f01761b53f73e45c42b1b200bec36c.md"
+      },
+      "pages": [
+        "wiki/entities/claude-hud-wrap.md",
+        "wiki/sources/claude-hud-wrap repo.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "claude-hud-wrap/NOTES.md"
+    },
+    "src-3c547ae350f6bfafedf2": {
+      "authority": "primary",
+      "content_kind": "code",
+      "content_sha256": "e114ca22a3194c64685997b9cf0c0ed008948cd3a926aa8019fc003dfd77d7c8",
+      "independence_key": "extreme-injector repo",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/e114ca22a3194c64685997b9cf0c0ed008948cd3a926aa8019fc003dfd77d7c8.py"
+      },
+      "pages": [
+        "wiki/concepts/Executable self-check.md",
+        "wiki/sources/extreme-injector repo.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "extreme-injector/tests/selfcheck_variants.py"
+    },
+    "src-3cf2d90542af7193474c": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "dd2632e5eecf17a7e32c98841c8358a5646d28915db29352c9411d2ecd19c464",
+      "independence_key": "extreme-injector repo",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/dd2632e5eecf17a7e32c98841c8358a5646d28915db29352c9411d2ecd19c464.md"
+      },
+      "pages": [
+        "wiki/concepts/Executable self-check.md",
+        "wiki/entities/de4dotEx.md",
+        "wiki/sources/extreme-injector repo.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "extreme-injector/docs/self-check.md"
+    },
+    "src-3d0dea38372ee5b0202b": {
+      "authority": "primary",
+      "content_kind": "code",
+      "content_sha256": "cadaa4ade2dc46fa5115de8a3b227ad86873b5961727bfd0d7ba4e260fab4649",
+      "independence_key": "pbzsav repo",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/cadaa4ade2dc46fa5115de8a3b227ad86873b5961727bfd0d7ba4e260fab4649.py"
+      },
+      "pages": [
+        "wiki/entities/ue-encrypted-save-json.md",
+        "wiki/sources/pbzsav repo.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "pbzsav/ue-encrypted-save-json/scripts/savejson.py"
+    },
+    "src-3d740c32ff39f703aa7d": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "b81f513de31cff4828d574dc6f80ef8e6cf5166081692ba7e16d664b852cc0cb",
+      "independence_key": "winrar repo",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/b81f513de31cff4828d574dc6f80ef8e6cf5166081692ba7e16d664b852cc0cb.md"
+      },
+      "pages": [
+        "wiki/entities/WinRAR nag patch.md",
+        "wiki/sources/winrar repo.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "re/winrar/NOTES.md"
+    },
+    "src-3e5c1557ee48aa3ae2d7": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "28e6472959c131ca4da93ed7465f8900ea9acb454b88be2dc9a7518fd3caafb3",
+      "independence_key": "ue5cedumper notes",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/28e6472959c131ca4da93ed7465f8900ea9acb454b88be2dc9a7518fd3caafb3.md"
+      },
+      "pages": [
+        "wiki/concepts/Building Windows C++ on Linux.md",
+        "wiki/concepts/Wine DLL loading.md",
+        "wiki/entities/UE5CEDumper.md",
+        "wiki/sources/UE5CEDumper notes.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "ue5cedumper/archive/pbz/README.md"
+    },
+    "src-3e832afefd25e25c8fca": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "c8a0ada86b2dd57d8628a090a0b57c3a700294b77bbf8c59d194920c413178f0",
+      "independence_key": "win11 notes",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/c8a0ada86b2dd57d8628a090a0b57c3a700294b77bbf8c59d194920c413178f0.md"
+      },
+      "pages": [
+        "wiki/concepts/Running Windows programs from Linux.md",
+        "wiki/entities/Windows 11 VM.md",
+        "wiki/sources/win11 notes.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "win11/HANDOFF.md"
+    },
+    "src-3f876300b31df5d7e181": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "458e92c68ccd2c40effa1af47aad67516d031db0830f71b64a7d74345d8fcb1e",
+      "independence_key": "checks 2026-12-29",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/458e92c68ccd2c40effa1af47aad67516d031db0830f71b64a7d74345d8fcb1e.md"
+      },
+      "pages": [
+        "wiki/concepts/Tkinter with uv's Python.md",
+        "wiki/entities/audio-separator.md",
+        "wiki/sources/UVR session.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "checks-2026-12-29.md"
+    },
+    "src-40e57b5790b316daf2d8": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "04a608abcb94255a8ce86d652411c23eda154c4d20cf62039265d90a18eeb0d8",
+      "independence_key": "project workflow",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/04a608abcb94255a8ce86d652411c23eda154c4d20cf62039265d90a18eeb0d8.md"
+      },
+      "pages": [
+        "wiki/concepts/Project workflow.md",
+        "wiki/entities/proj.md",
+        "wiki/sources/Project workflow files.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "proj/README.md"
+    },
+    "src-47f1956c6b80d270ac9e": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "ece4769ade2e75f96702053cb02a77dada7a3d20620fcc1a1b76410d489213d1",
+      "independence_key": "ue5cedumper notes",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/ece4769ade2e75f96702053cb02a77dada7a3d20620fcc1a1b76410d489213d1.md"
+      },
+      "pages": [
+        "wiki/concepts/Building Windows C++ on Linux.md",
+        "wiki/concepts/Wine DLL loading.md",
+        "wiki/concepts/usmap file.md",
+        "wiki/entities/UE5CEDumper.md",
+        "wiki/entities/Unreal helper scripts.md",
+        "wiki/sources/UE5CEDumper notes.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "ue5cedumper/PROVENANCE.md"
+    },
+    "src-497b5066985795ce0a4b": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "bbce8bd0a626e8a9a759c956452f2c6d484e1dbed8baf54f28005d8fc12709f4",
+      "independence_key": "UVR session",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/bbce8bd0a626e8a9a759c956452f2c6d484e1dbed8baf54f28005d8fc12709f4.md"
+      },
+      "pages": [
+        "wiki/concepts/Tkinter with uv's Python.md",
+        "wiki/sources/UVR session.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "NOTES-linux-tk.md"
+    },
+    "src-49a3933838cd17a5cbdb": {
+      "authority": "primary",
+      "content_kind": "code",
+      "content_sha256": "1d3211e5e3068675b99200cf0fee6d59d0f2745cf945a884337fd97201cf560c",
+      "independence_key": "win11 notes",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/1d3211e5e3068675b99200cf0fee6d59d0f2745cf945a884337fd97201cf560c.sh"
+      },
+      "pages": [
+        "wiki/concepts/Running Windows programs from Linux.md",
+        "wiki/sources/win11 notes.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "win11/wsl/tools/gexec.sh"
+    },
+    "src-4b634fc34a1da330e8fc": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "675fe93bd6559efa63076bb988da099b4e0a4193c134a4ef7936a84505af1db2",
+      "independence_key": "project workflow",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/675fe93bd6559efa63076bb988da099b4e0a4193c134a4ef7936a84505af1db2.md"
+      },
+      "pages": [
+        "wiki/concepts/Project workflow.md",
+        "wiki/entities/proj.md",
+        "wiki/sources/Project workflow files.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "proj/KICKOFF.md"
+    },
+    "src-504ccbcbc65a52bc553a": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "f3934c497caf5494510eb81f16b1f5d9d01c9aba01862e71db3e3914d0953323",
+      "independence_key": "UVR session",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/f3934c497caf5494510eb81f16b1f5d9d01c9aba01862e71db3e3914d0953323.md"
+      },
+      "pages": [
+        "wiki/concepts/Tkinter with uv's Python.md",
+        "wiki/entities/audio-separator.md",
+        "wiki/sources/UVR session.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "UVR session.md"
+    },
+    "src-50f078dd546dd2c9da62": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "f24a71d8472245292c34554149d38e4daba6a446121acdf784b3e8eaf2c5fa09",
+      "independence_key": "mathjax-preview notes",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/f24a71d8472245292c34554149d38e4daba6a446121acdf784b3e8eaf2c5fa09.md"
+      },
+      "pages": [
+        "wiki/entities/MathJax Preview.md",
+        "wiki/sources/mathjax-preview repo.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "mathjax-preview/KICKOFF.md"
+    },
+    "src-50f2bef5ade11696b692": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "90666c849c19ccbe5c2e5dcfba6a27e46edcb565459efc9ba6ba68a6851a0ebf",
+      "independence_key": "ue5cedumper notes",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/90666c849c19ccbe5c2e5dcfba6a27e46edcb565459efc9ba6ba68a6851a0ebf.md"
+      },
+      "pages": [
+        "wiki/entities/UE5CEDumper.md",
+        "wiki/sources/UE5CEDumper notes.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "ue5cedumper/templates/game-CLAUDE.md"
+    },
+    "src-524e44348fcd6b2dbaf0": {
+      "authority": "primary",
+      "content_kind": "code",
+      "content_sha256": "8bfc8d03ace7d0411f60c4428781a285817b669e39dd28187f1d56b5cefdb1c7",
+      "independence_key": "pbzsav repo",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/8bfc8d03ace7d0411f60c4428781a285817b669e39dd28187f1d56b5cefdb1c7.py"
+      },
+      "pages": [
+        "wiki/concepts/Phantom Blade Zero save format.md",
+        "wiki/entities/pbzsav.md",
+        "wiki/sources/pbzsav repo.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "pbzsav/pbzsav.py"
+    },
+    "src-52fdac1bace1162dfe5b": {
+      "authority": "primary",
+      "content_kind": "code",
+      "content_sha256": "d69f75e814ae912d1e79e50a1bb1f5234113b9e9d7d57a104682dbd6fac25400",
+      "independence_key": "extreme-injector repo",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/d69f75e814ae912d1e79e50a1bb1f5234113b9e9d7d57a104682dbd6fac25400.patch"
+      },
+      "pages": [
+        "wiki/entities/de4dotEx.md",
+        "wiki/sources/extreme-injector repo.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "extreme-injector/patches/de4dotEx-privatescope-lookup.patch"
+    },
+    "src-5e160db372350b1e0155": {
+      "authority": "primary",
+      "content_kind": "code",
+      "content_sha256": "1da8096fac5876cd2bd483db39cd02c31e38f1fcc66bd71ef992e45f2bc98393",
+      "independence_key": "pbzsav repo",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/1da8096fac5876cd2bd483db39cd02c31e38f1fcc66bd71ef992e45f2bc98393.py"
+      },
+      "pages": [
+        "wiki/concepts/Phantom Blade Zero save format.md",
+        "wiki/entities/pbzsav.md",
+        "wiki/sources/pbzsav repo.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "pbzsav/tools/find_key.py"
+    },
+    "src-631092de9c5c20dd4c30": {
+      "authority": "primary",
+      "content_kind": "code",
+      "content_sha256": "3c019e6e1d444f6f35332d9359c156f342867e93416332bd7cc9309b17f99e39",
+      "independence_key": "uassettool repo",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/3c019e6e1d444f6f35332d9359c156f342867e93416332bd7cc9309b17f99e39.py"
+      },
+      "pages": [
+        "wiki/entities/uassettool.md",
+        "wiki/sources/uassettool repo.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "uassettool/uassettool.py"
+    },
+    "src-6a336426c793f2b560e0": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "3d2aadf47178e34dad476d266aaa2253161902c892974a800b02ef73427ccf4a",
+      "independence_key": "blog",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/3d2aadf47178e34dad476d266aaa2253161902c892974a800b02ef73427ccf4a.md"
+      },
+      "pages": [
+        "wiki/entities/Blog.md",
+        "wiki/sources/Blog files.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "KICKOFF.md"
+    },
+    "src-6b2a5fe2ae5ea3cac71b": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "31ad8e404b31c297d9f5f0c89b7a55f9995fdecc28be44f8858a0c4428392b3f",
+      "independence_key": "vibecoding notes",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/31ad8e404b31c297d9f5f0c89b7a55f9995fdecc28be44f8858a0c4428392b3f.md"
+      },
+      "pages": [
+        "wiki/concepts/Signs of AI-generated code.md",
+        "wiki/sources/Vibecoding studies.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "vibecoding/logitech-hub-linux/ANALYSIS.md"
+    },
+    "src-70427a95bc51f9a0871a": {
+      "authority": "primary",
+      "content_kind": "code",
+      "content_sha256": "da8be9e33320fa1f1e141025654c53843ca40fdc578ecb14a9a739c7a838b576",
+      "independence_key": "claude-hud-wrap repo",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/da8be9e33320fa1f1e141025654c53843ca40fdc578ecb14a9a739c7a838b576.mjs"
+      },
+      "pages": [
+        "wiki/entities/claude-hud-wrap.md",
+        "wiki/sources/claude-hud-wrap repo.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "claude-hud-wrap/hud-wrap.mjs"
+    },
+    "src-71160b0eca3a4f4d7267": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "2716b2c24f88d02938f918528d8a7bbc3672eaf4b8bd127c178ebbdeafbd23ef",
+      "independence_key": "phone sessions",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/2716b2c24f88d02938f918528d8a7bbc3672eaf4b8bd127c178ebbdeafbd23ef.md"
+      },
+      "pages": [
+        "wiki/concepts/Android phone and PC.md",
+        "wiki/sources/Phone sessions.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "README.md"
+    },
+    "src-7289ee82e12a4fcc2029": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "7970c10fa23c1e7b77421a6554e9c497947711f32aa9dc3658ac92838b325c4c",
+      "independence_key": "blog",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/7970c10fa23c1e7b77421a6554e9c497947711f32aa9dc3658ac92838b325c4c.md"
+      },
+      "pages": [
+        "wiki/entities/Blog.md",
+        "wiki/sources/Blog files.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "_posts/2026-12-23-self-check.md"
+    },
+    "src-7343f628172fc8db8149": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "63ea523c8a8dc4b9c41c7742aad721276ff367dc4e097ccc770fdcd8f3b74cc0",
+      "independence_key": "mathjax-preview notes",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/63ea523c8a8dc4b9c41c7742aad721276ff367dc4e097ccc770fdcd8f3b74cc0.md"
+      },
+      "pages": [
+        "wiki/entities/MathJax Preview.md",
+        "wiki/sources/mathjax-preview repo.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "mathjax-preview/README.md"
+    },
+    "src-762bcc3c1aa369fbeed1": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "968a7c05b284613338c2cec510c4674c6350c8b3c2ca1162a2890421bdbddc2e",
+      "independence_key": "winrar repo",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/968a7c05b284613338c2cec510c4674c6350c8b3c2ca1162a2890421bdbddc2e.md"
+      },
+      "pages": [
+        "wiki/entities/WinRAR nag patch.md",
+        "wiki/sources/winrar repo.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "re/winrar/README.md"
+    },
+    "src-76ac692e98d7d107595b": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "69d1cb8630b7ab2ad44da85ea60acec759c5c1d889977704ad60eabecd89d717",
+      "independence_key": "claude-hud-wrap repo",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/69d1cb8630b7ab2ad44da85ea60acec759c5c1d889977704ad60eabecd89d717.md"
+      },
+      "pages": [
+        "wiki/entities/claude-hud-wrap.md",
+        "wiki/sources/claude-hud-wrap repo.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "claude-hud-wrap/README.md"
+    },
+    "src-78fcab6a5e8df82752d4": {
+      "authority": "primary",
+      "content_kind": "code",
+      "content_sha256": "963cff68f4397435a1daa014c2db9d7544c7a3287572b59825dfb0de161a9573",
+      "independence_key": "win11 notes",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/963cff68f4397435a1daa014c2db9d7544c7a3287572b59825dfb0de161a9573.sh"
+      },
+      "pages": [
+        "wiki/concepts/Nested virtualization in WSL.md",
+        "wiki/sources/win11 notes.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "win11/wsl/dkms/kvm-decodeassists/dkms-build.sh"
+    },
+    "src-796769d592bf7c4d3db4": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "e586ead827e5f6c994c2b5c486e9245ea80909226cf7f5155edcf9cd3aa27187",
+      "independence_key": "g502-hub session",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/e586ead827e5f6c994c2b5c486e9245ea80909226cf7f5155edcf9cd3aa27187.md"
+      },
+      "pages": [
+        "wiki/concepts/Mouse buttons under X11.md",
+        "wiki/sources/g502-hub session.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "g502-hub session.md"
+    },
+    "src-79958396168ec7e5398d": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "245373e1bee4015a39b65e8246d522fa146c5086935322ed5231e9214d79ff92",
+      "independence_key": "recompilation notes",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/245373e1bee4015a39b65e8246d522fa146c5086935322ed5231e9214d79ff92.md"
+      },
+      "pages": [
+        "wiki/entities/God of War PC port.md",
+        "wiki/sources/Recompilation notes.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "re/recomp/ps2/ps2recomp-parity/NOTES.md"
+    },
+    "src-7ef97e9e3ac7329f5c45": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "a37cd2a115479edb38416cbbb24e9b3aec3cba3411e71d7a52c88631b54219e5",
+      "independence_key": "phone sessions",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/a37cd2a115479edb38416cbbb24e9b3aec3cba3411e71d7a52c88631b54219e5.md"
+      },
+      "pages": [
+        "wiki/concepts/Android phone and PC.md",
+        "wiki/sources/Phone sessions.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "phone and PC transcript.md"
+    },
+    "src-80e174e23a416b9231e2": {
+      "authority": "primary",
+      "content_kind": "code",
+      "content_sha256": "720472214cdee147fe3b3ab57ff5a15ee6bd6b55a9dff7db35e9ce4daeef86bf",
+      "independence_key": "claude-hud-wrap repo",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/720472214cdee147fe3b3ab57ff5a15ee6bd6b55a9dff7db35e9ce4daeef86bf.mjs"
+      },
+      "pages": [
+        "wiki/entities/claude-hud-wrap.md",
+        "wiki/sources/claude-hud-wrap repo.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "claude-hud-wrap/hud-tui.mjs"
+    },
+    "src-826af45038d026b6a876": {
+      "authority": "primary",
+      "content_kind": "code",
+      "content_sha256": "23c322b82d573738adef89635eb004e444bd1f0c28abfca65768a1236dd8d2e8",
+      "independence_key": "extreme-injector repo",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/23c322b82d573738adef89635eb004e444bd1f0c28abfca65768a1236dd8d2e8.py"
+      },
+      "pages": [
+        "wiki/concepts/Executable self-check.md",
+        "wiki/sources/extreme-injector repo.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "extreme-injector/tools/checkdump/checkdump.py"
+    },
+    "src-8592f4c4a6637b15ba58": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "f7178c0c03b6c8c768e47967383a03b10e2982818b6e8f6a01719b3aee27c83c",
+      "independence_key": "project workflow",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/f7178c0c03b6c8c768e47967383a03b10e2982818b6e8f6a01719b3aee27c83c.md"
+      },
+      "pages": [
+        "wiki/concepts/Project workflow.md",
+        "wiki/sources/Project workflow files.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "PROJECT-TEMPLATE.md"
+    },
+    "src-85a4f2f017f8338589dd": {
+      "authority": "primary",
+      "content_kind": "code",
+      "content_sha256": "79385be8df4735216487592440b2e9edd0185c7cec10a657a36f94547e28ab2b",
+      "independence_key": "extreme-injector repo",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/79385be8df4735216487592440b2e9edd0185c7cec10a657a36f94547e28ab2b.sh"
+      },
+      "pages": [
+        "wiki/concepts/Executable self-check.md",
+        "wiki/sources/extreme-injector repo.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "extreme-injector/tests/callcheck.sh"
+    },
+    "src-8a60df7b6731f1392a01": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "de64c32620706e829ee46b7afa3fa9cd15ce0fffc824f37804859b98f8e43d7d",
+      "independence_key": "blog",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/de64c32620706e829ee46b7afa3fa9cd15ce0fffc824f37804859b98f8e43d7d.md"
+      },
+      "pages": [
+        "wiki/entities/Blog.md",
+        "wiki/sources/Blog files.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "_posts/2026-12-17-hello.md"
+    },
+    "src-8eba66ac561ea85f5e91": {
+      "authority": "primary",
+      "content_kind": "code",
+      "content_sha256": "424c8c33f32a8746f3104b91df1501bf6bec9b5428e8827d36e7df7fb446a4fb",
+      "independence_key": "claude-hud-wrap repo",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/424c8c33f32a8746f3104b91df1501bf6bec9b5428e8827d36e7df7fb446a4fb.jsonc"
+      },
+      "pages": [
+        "wiki/entities/claude-hud-wrap.md",
+        "wiki/sources/claude-hud-wrap repo.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "claude-hud-wrap/config.jsonc"
+    },
+    "src-9151b7ae5a5f4d54d717": {
+      "authority": "primary",
+      "content_kind": "code",
+      "content_sha256": "40943e66fa1c91cff358b6aac335221ffed8134f1c4c58efdc55623c9ea33a63",
+      "independence_key": "win11 notes",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/40943e66fa1c91cff358b6aac335221ffed8134f1c4c58efdc55623c9ea33a63.sh"
+      },
+      "pages": [
+        "wiki/concepts/virtiofsd crash.md",
+        "wiki/sources/win11 notes.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "win11/qemu/tools/downgrade-virtiofsd.sh"
+    },
+    "src-93d766b893765dd1333e": {
+      "authority": "primary",
+      "content_kind": "code",
+      "content_sha256": "afceafc54dfa4fb6aaaed88746abd07808e2f09f8d05c81fc946cc38800d34bf",
+      "independence_key": "phone sessions",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/afceafc54dfa4fb6aaaed88746abd07808e2f09f8d05c81fc946cc38800d34bf.sh"
+      },
+      "pages": [
+        "wiki/concepts/Android phone and PC.md",
+        "wiki/sources/Phone sessions.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "moto-link.sh"
+    },
+    "src-9417c2ed95a6f3d756a2": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "7c8a3e3afe285ab1bd44509fd38caf3b7cadf172b1ffc4dfb17b6e10b3141821",
+      "independence_key": "win11 notes",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/7c8a3e3afe285ab1bd44509fd38caf3b7cadf172b1ffc4dfb17b6e10b3141821.md"
+      },
+      "pages": [
+        "wiki/concepts/Nested virtualization in WSL.md",
+        "wiki/concepts/Running Windows programs from Linux.md",
+        "wiki/entities/Windows 11 VM.md",
+        "wiki/sources/win11 notes.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "win11/wsl/ENVIRONMENT.md"
+    },
+    "src-94f50bff2b69d97a9047": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "18cbfc9ae85e766096420d0e0cf3a65b02a6e10feaac521b48b5859d631b8bd7",
+      "independence_key": "blog",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/18cbfc9ae85e766096420d0e0cf3a65b02a6e10feaac521b48b5859d631b8bd7.md"
+      },
+      "pages": [
+        "wiki/entities/Blog.md",
+        "wiki/sources/Blog files.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "_posts/2026-12-23-building-this-blog.md"
+    },
+    "src-964ba5c69bf3c5ad47bb": {
+      "authority": "primary",
+      "content_kind": "code",
+      "content_sha256": "0630b297155fb985574a2d94e6d9b4334928fc73e019e6c6b9c93b45e39a7264",
+      "independence_key": "project workflow",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/0630b297155fb985574a2d94e6d9b4334928fc73e019e6c6b9c93b45e39a7264.toml"
+      },
+      "pages": [
+        "wiki/concepts/Project workflow.md",
+        "wiki/entities/proj.md",
+        "wiki/sources/Project workflow files.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "projects.toml"
+    },
+    "src-995d27d25be4c1a29df9": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "4952c5e7a3fc63682c02c1c551b95212dcd33531bfeaae91251058a58a39c385",
+      "independence_key": "blog",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/4952c5e7a3fc63682c02c1c551b95212dcd33531bfeaae91251058a58a39c385.md"
+      },
+      "pages": [
+        "wiki/entities/Blog.md",
+        "wiki/sources/Blog files.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "blog-wrapup-SKILL.md"
+    },
+    "src-99c6c048cc8c6abbabed": {
+      "authority": "primary",
+      "content_kind": "code",
+      "content_sha256": "3a2ca45f6d9e05780b222058ec1acd106d208080e7c2ffe68a4825f41a1376d4",
+      "independence_key": "extreme-injector repo",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/3a2ca45f6d9e05780b222058ec1acd106d208080e7c2ffe68a4825f41a1376d4.cs"
+      },
+      "pages": [
+        "wiki/concepts/Executable self-check.md",
+        "wiki/entities/de4dotEx.md",
+        "wiki/sources/extreme-injector repo.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "extreme-injector/tools/iltool/Program.cs"
+    },
+    "src-9b7007f80a544ef44d75": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "953af7d06898ce9d5383408ff52e10fe78e190883b49455ccf02908757ee8ff5",
+      "independence_key": "blog",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/953af7d06898ce9d5383408ff52e10fe78e190883b49455ccf02908757ee8ff5.md"
+      },
+      "pages": [
+        "wiki/entities/Blog.md",
+        "wiki/entities/pmscan.md",
+        "wiki/sources/Blog files.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "_posts/2026-12-27-pmscan.md"
+    },
+    "src-9e476e5c6d84f701b3dd": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "25a45938df5f1bf74021b5f251820f1421cb4b1fa1f366caf0d87ebb635a4f80",
+      "independence_key": "extreme-injector repo",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/25a45938df5f1bf74021b5f251820f1421cb4b1fa1f366caf0d87ebb635a4f80.md"
+      },
+      "pages": [
+        "wiki/sources/extreme-injector repo.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "extreme-injector/KICKOFF.md"
+    },
+    "src-a355cfaf6cf1c72751a6": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "7681492e2a34e9ec49f2515736f962e7aea89ff1c0b9dda0d1e4a00e82efd627",
+      "independence_key": "extreme-injector repo",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/7681492e2a34e9ec49f2515736f962e7aea89ff1c0b9dda0d1e4a00e82efd627.md"
+      },
+      "pages": [
+        "wiki/concepts/Executable self-check.md",
+        "wiki/sources/extreme-injector repo.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "extreme-injector/mystery-exe-failfast-brief.md"
+    },
+    "src-a51bd19f3c300c7f0e2b": {
+      "authority": "primary",
+      "content_kind": "code",
+      "content_sha256": "20b155973dc2c2f8e68da4c4085fc329361f18e64db2219c298ab38e7e862d5a",
+      "independence_key": "win11 notes",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/20b155973dc2c2f8e68da4c4085fc329361f18e64db2219c298ab38e7e862d5a.conf"
+      },
+      "pages": [
+        "wiki/concepts/Nested virtualization in WSL.md",
+        "wiki/sources/win11 notes.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "win11/wsl/dkms/kvm-decodeassists/dkms.conf"
+    },
+    "src-a87a9db49de4be7ae3d3": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "cd1a38e1c99f65d3d38347b10b7a7f20ce92357a669f84b6831b37ee7b1e2f9d",
+      "independence_key": "blog",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/cd1a38e1c99f65d3d38347b10b7a7f20ce92357a669f84b6831b37ee7b1e2f9d.md"
+      },
+      "pages": [
+        "wiki/entities/Blog.md",
+        "wiki/sources/Blog files.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "CLAUDE.md"
+    },
+    "src-a9e93f75f0f2f76a56c7": {
+      "authority": "primary",
+      "content_kind": "code",
+      "content_sha256": "0634e4fcbfde186792c2553b1dcca46822b5708d807a90e58ce8009217a0bdd4",
+      "independence_key": "extreme-injector repo",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/0634e4fcbfde186792c2553b1dcca46822b5708d807a90e58ce8009217a0bdd4.sh"
+      },
+      "pages": [
+        "wiki/entities/de4dotEx.md",
+        "wiki/sources/extreme-injector repo.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "extreme-injector/build.sh"
+    },
+    "src-ab97df500b7a63a29e30": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "bf01a20f0b1e8c25e79537e4fe24c88f9d007a61035aeff8b51a31221a9b18e6",
+      "independence_key": "phone sessions",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/bf01a20f0b1e8c25e79537e4fe24c88f9d007a61035aeff8b51a31221a9b18e6.md"
+      },
+      "pages": [
+        "wiki/concepts/Android phone and PC.md",
+        "wiki/sources/Phone sessions.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "CLAUDE.md"
+    },
+    "src-aeb96cdf3ddd5ae5ad65": {
+      "authority": "primary",
+      "content_kind": "code",
+      "content_sha256": "9e3a5bc6675d06c091fd3f26af3f3168e6a52de029c6b5fdf736950f66642adc",
+      "independence_key": "claude-hud-wrap repo",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/9e3a5bc6675d06c091fd3f26af3f3168e6a52de029c6b5fdf736950f66642adc.tsx"
+      },
+      "pages": [
+        "wiki/entities/claude-hud-wrap.md",
+        "wiki/sources/claude-hud-wrap repo.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "claude-hud-wrap/mod/hud-tui/hooks/register.tsx"
+    },
+    "src-af4bdccaea1c22a1d17f": {
+      "authority": "primary",
+      "content_kind": "code",
+      "content_sha256": "31c1bf27bdbb254c75fe35125855ccac04dd94471bcf59a3d38bbc83b2906a1b",
+      "independence_key": "winrar repo",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/31c1bf27bdbb254c75fe35125855ccac04dd94471bcf59a3d38bbc83b2906a1b.sh"
+      },
+      "pages": [
+        "wiki/entities/WinRAR nag patch.md",
+        "wiki/sources/winrar repo.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "re/winrar/tools/test_nag.sh"
+    },
+    "src-afd6a5a533764e9b8779": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "b6e600c681eac94ae2da72ae3540963f127b80fdd86c7a6ac0eef04ce2a57111",
+      "independence_key": "extreme-injector repo",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/b6e600c681eac94ae2da72ae3540963f127b80fdd86c7a6ac0eef04ce2a57111.md"
+      },
+      "pages": [
+        "wiki/concepts/Executable self-check.md",
+        "wiki/concepts/Wine sandbox.md",
+        "wiki/entities/de4dotEx.md",
+        "wiki/sources/extreme-injector repo.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "extreme-injector/NOTES.md"
+    },
+    "src-b03562b7e235582ce1b6": {
+      "authority": "primary",
+      "content_kind": "code",
+      "content_sha256": "4e25f1e482485db883cb141e8d3fbc2b82b1d0efc0e1119e4b53a7d813080a00",
+      "independence_key": "blog",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/4e25f1e482485db883cb141e8d3fbc2b82b1d0efc0e1119e4b53a7d813080a00.yml"
+      },
+      "pages": [
+        "wiki/entities/Blog.md",
+        "wiki/sources/Blog files.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "_config.yml"
+    },
+    "src-b266aac663a536ad39eb": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "4d98216fcacbbceb53d9faecb76960ddf007be2717b2b3dcc2dc1eb93e7d038b",
+      "independence_key": "phone sessions",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/4d98216fcacbbceb53d9faecb76960ddf007be2717b2b3dcc2dc1eb93e7d038b.md"
+      },
+      "pages": [
+        "wiki/concepts/Android phone and PC.md",
+        "wiki/sources/Phone sessions.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "phone setup transcript.md"
+    },
+    "src-b8f9176a207f9e2a66e9": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "a9bd2c00ba7b125f2a601321980c8196332f301542d3b4a3b0b2bc42e1d6bcdc",
+      "independence_key": "recompilation notes",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/a9bd2c00ba7b125f2a601321980c8196332f301542d3b4a3b0b2bc42e1d6bcdc.md"
+      },
+      "pages": [
+        "wiki/entities/God of War PC port.md",
+        "wiki/sources/Recompilation notes.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "re/README.md"
+    },
+    "src-b967247e03914557513c": {
+      "authority": "primary",
+      "content_kind": "code",
+      "content_sha256": "3ec8df376c0a01f73e226bc204f97b450b6db201a74aeaf14e63e245c797162e",
+      "independence_key": "extreme-injector repo",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/3ec8df376c0a01f73e226bc204f97b450b6db201a74aeaf14e63e245c797162e.sh"
+      },
+      "pages": [
+        "wiki/concepts/Executable self-check.md",
+        "wiki/sources/extreme-injector repo.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "extreme-injector/tests/selfcheck.sh"
+    },
+    "src-bae142873d3b2f9bd7b6": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "77f4d9d0b9a7efd19b4a013be49ef677a92d121dd354d762e8cbda61169bb734",
+      "independence_key": "uassettool repo",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/77f4d9d0b9a7efd19b4a013be49ef677a92d121dd354d762e8cbda61169bb734.md"
+      },
+      "pages": [
+        "wiki/entities/uassettool.md",
+        "wiki/sources/uassettool repo.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "uassettool/README.md"
+    },
+    "src-beb1b478cdda4ccfd71c": {
+      "authority": "primary",
+      "content_kind": "code",
+      "content_sha256": "345df75202eb2e2dda708779e08f3576b50f0c0f96415d7ffbcac3803535d8ec",
+      "independence_key": "winrar repo",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/345df75202eb2e2dda708779e08f3576b50f0c0f96415d7ffbcac3803535d8ec.py"
+      },
+      "pages": [
+        "wiki/entities/WinRAR nag patch.md",
+        "wiki/sources/winrar repo.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "re/winrar/tools/patch_nag.py"
+    },
+    "src-c104bdfa1d7063583d3f": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "e31ea7f16e437e81b07c5da7c8de0227122f4417973ecd7c1fb3cb143f861ee1",
+      "independence_key": "win11 notes",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/e31ea7f16e437e81b07c5da7c8de0227122f4417973ecd7c1fb3cb143f861ee1.md"
+      },
+      "pages": [
+        "wiki/concepts/Running Windows programs from Linux.md",
+        "wiki/sources/win11 notes.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "win11/vmtest/README.md"
+    },
+    "src-c1ef1f16cc8610c10c85": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "b92ae8d6a1bd147986dd25cd0c1b8b3ae722935b34116d8a2ab015b67f6f1990",
+      "independence_key": "ue5cedumper notes",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/b92ae8d6a1bd147986dd25cd0c1b8b3ae722935b34116d8a2ab015b67f6f1990.md"
+      },
+      "pages": [
+        "wiki/concepts/Finding values in an Unreal game.md",
+        "wiki/concepts/Reading Blueprint logic.md",
+        "wiki/concepts/Wine DLL loading.md",
+        "wiki/concepts/usmap file.md",
+        "wiki/entities/UE5CEDumper.md",
+        "wiki/entities/Unreal helper scripts.md",
+        "wiki/sources/UE5CEDumper notes.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "ue5cedumper/templates/game-workflow.md"
+    },
+    "src-c961669691effb73ff29": {
+      "authority": "primary",
+      "content_kind": "code",
+      "content_sha256": "1f04b36be0882066892131a9ff3fe72a2908b1ef7cf746e183ed8ffb4c9ba416",
+      "independence_key": "win11 notes",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/1f04b36be0882066892131a9ff3fe72a2908b1ef7cf746e183ed8ffb4c9ba416.patch"
+      },
+      "pages": [
+        "wiki/concepts/virtiofsd crash.md",
+        "wiki/sources/win11 notes.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "win11/qemu/patches/virtiofsd-1.15.0-lookup-einval.patch"
+    },
+    "src-c9f805edb04fd4ca5ad1": {
+      "authority": "primary",
+      "content_kind": "code",
+      "content_sha256": "feaa0e8d3fcfbd79e1d36b0d8c93c94028fe8912afe194a2fd44c6bc66468518",
+      "independence_key": "mathjax-preview notes",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/feaa0e8d3fcfbd79e1d36b0d8c93c94028fe8912afe194a2fd44c6bc66468518.rs"
+      },
+      "pages": [
+        "wiki/entities/MathJax Preview.md",
+        "wiki/sources/mathjax-preview repo.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "mathjax-preview/build.rs"
+    },
+    "src-d00d53e778ca900a72ff": {
+      "authority": "primary",
+      "content_kind": "code",
+      "content_sha256": "1acce1a1efdf8fbe6db1d48217aad4543cb1ea2add15b6eda1ac23f7b9e2c962",
+      "independence_key": "extreme-injector repo",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/1acce1a1efdf8fbe6db1d48217aad4543cb1ea2add15b6eda1ac23f7b9e2c962.sh"
+      },
+      "pages": [
+        "wiki/concepts/Wine sandbox.md",
+        "wiki/sources/extreme-injector repo.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "extreme-injector/run.sh"
+    },
+    "src-d48808b02e78d8709820": {
+      "authority": "primary",
+      "content_kind": "code",
+      "content_sha256": "90d301534ac1284c9576ca92acced497c7b9f653d99e3d8d8957a4fbb91f6391",
+      "independence_key": "pbzsav repo",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/90d301534ac1284c9576ca92acced497c7b9f653d99e3d8d8957a4fbb91f6391.sh"
+      },
+      "pages": [
+        "wiki/concepts/Phantom Blade Zero save format.md",
+        "wiki/sources/pbzsav repo.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "pbzsav/tools/pbz_key.sh"
+    },
+    "src-d4de228806b967ba911b": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "b2c0da87c50a44f6bf0a2273b213ae08867e51d82d56e050eb5074489270966d",
+      "independence_key": "project workflow",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/b2c0da87c50a44f6bf0a2273b213ae08867e51d82d56e050eb5074489270966d.md"
+      },
+      "pages": [
+        "wiki/entities/proj.md",
+        "wiki/sources/Project workflow files.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "proj/KICKOFF-TUI.md"
+    },
+    "src-d9509892ee07e8dc5b53": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "51d9fb51a04c5f266f1518dc8bd50b2256864ce7498568f550691af0333c0bf8",
+      "independence_key": "vibecoding notes",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/51d9fb51a04c5f266f1518dc8bd50b2256864ce7498568f550691af0333c0bf8.md"
+      },
+      "pages": [
+        "wiki/concepts/Signs of AI-generated code.md",
+        "wiki/sources/Vibecoding studies.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "vibecoding/logitech-hub-linux/NOTES.md"
+    },
+    "src-db0e33da88260644c75b": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "b60aa608ee08b50a055249820a30033150a1c68c2a89eaeaf1fcb7d2af01fa55",
+      "independence_key": "blog",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/b60aa608ee08b50a055249820a30033150a1c68c2a89eaeaf1fcb7d2af01fa55.md"
+      },
+      "pages": [
+        "wiki/entities/Blog.md",
+        "wiki/sources/Blog files.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "README.md"
+    },
+    "src-dcece78e84eecbae10f2": {
+      "authority": "primary",
+      "content_kind": "code",
+      "content_sha256": "af663ee3ac51038af14374eb974d739af6f3e5f07ac800ef35f99fc3663092ef",
+      "independence_key": "win11 notes",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/af663ee3ac51038af14374eb974d739af6f3e5f07ac800ef35f99fc3663092ef.sh"
+      },
+      "pages": [
+        "wiki/concepts/virtiofsd crash.md",
+        "wiki/sources/win11 notes.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "win11/qemu/tools/build-patched-virtiofsd.sh"
+    },
+    "src-e2f2d82c30bb5a60a89e": {
+      "authority": "primary",
+      "content_kind": "code",
+      "content_sha256": "b9274a231e33257d980c1616355d385318971747c0975f834dd587cd15731f8c",
+      "independence_key": "pbzsav repo",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/b9274a231e33257d980c1616355d385318971747c0975f834dd587cd15731f8c.py"
+      },
+      "pages": [
+        "wiki/entities/ue-encrypted-save-json.md",
+        "wiki/sources/pbzsav repo.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "pbzsav/ue-encrypted-save-json/scripts/selftest.py"
+    },
+    "src-ecaf15ba39cd783bec25": {
+      "authority": "primary",
+      "content_kind": "code",
+      "content_sha256": "aac7e8f28086a1d69c58ca034129818df3955c1310afe4077ee16eff1bfce3d2",
+      "independence_key": "claude-hud-wrap repo",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/aac7e8f28086a1d69c58ca034129818df3955c1310afe4077ee16eff1bfce3d2.mjs"
+      },
+      "pages": [
+        "wiki/entities/claude-hud-wrap.md",
+        "wiki/sources/claude-hud-wrap repo.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "claude-hud-wrap/make-config.mjs"
+    },
+    "src-f0bba9a63a2561486cde": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "1fe1b4fc4b24d72bf657c11a7694b0ae289c7f623ff4c7dcb5c231026b11044d",
+      "independence_key": "pbzsav repo",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/1fe1b4fc4b24d72bf657c11a7694b0ae289c7f623ff4c7dcb5c231026b11044d.md"
+      },
+      "pages": [
+        "wiki/entities/ue-encrypted-save-json.md",
+        "wiki/sources/pbzsav repo.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "pbzsav/ue-encrypted-save-json/SKILL.md"
+    },
+    "src-f0f4f545fc1aba32eb91": {
+      "authority": "primary",
+      "content_kind": "code",
+      "content_sha256": "59763ed643a54ba031c5a90ee0eb59462ae5b229d03c98b8c475e20eca37e259",
+      "independence_key": "pbzsav repo",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/59763ed643a54ba031c5a90ee0eb59462ae5b229d03c98b8c475e20eca37e259.json"
+      },
+      "pages": [
+        "wiki/entities/ue-encrypted-save-json.md",
+        "wiki/sources/pbzsav repo.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "pbzsav/ue-encrypted-save-json/profiles/pbzs_v3.json"
+    },
+    "src-f1d2bf55aaaf96d1eecc": {
+      "authority": "primary",
+      "content_kind": "code",
+      "content_sha256": "79e04d428afedcfad9d35b067fe16b7865801bc077e39adbaf58f8af8aa5ca7c",
+      "independence_key": "extreme-injector repo",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/79e04d428afedcfad9d35b067fe16b7865801bc077e39adbaf58f8af8aa5ca7c.patch"
+      },
+      "pages": [
+        "wiki/entities/de4dotEx.md",
+        "wiki/sources/extreme-injector repo.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "extreme-injector/patches/de4dotEx-newarr-unknown-size.patch"
+    },
+    "src-f496a889659b8b9b75a6": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "9583bd81cda5d8c84de7084d4fd6a4aa4e6bea7d10c7d234778f40cc9ace4f02",
+      "independence_key": "vibecoding notes",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/9583bd81cda5d8c84de7084d4fd6a4aa4e6bea7d10c7d234778f40cc9ace4f02.md"
+      },
+      "pages": [
+        "wiki/concepts/Signs of AI-generated code.md",
+        "wiki/sources/Vibecoding studies.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "vibecoding/README.md"
+    },
+    "src-f87e797b83591ce5fa7d": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "886719a689acdbe4a6770663d0689c3638e0cc1bc3d9c717cf7fdc639b126c05",
+      "independence_key": "pbzsav repo",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/886719a689acdbe4a6770663d0689c3638e0cc1bc3d9c717cf7fdc639b126c05.md"
+      },
+      "pages": [
+        "wiki/concepts/Phantom Blade Zero save format.md",
+        "wiki/entities/pbzsav.md",
+        "wiki/sources/pbzsav repo.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "pbzsav/PROVENANCE.md"
+    },
+    "src-f8e495f5579e2ffaf07f": {
+      "authority": "primary",
+      "content_kind": "code",
+      "content_sha256": "a7f75810f475483ce288fafa23aabbaf188c1f7e0019b87f84c8beca88951bd2",
+      "independence_key": "extreme-injector repo",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/a7f75810f475483ce288fafa23aabbaf188c1f7e0019b87f84c8beca88951bd2.c"
+      },
+      "pages": [
+        "wiki/concepts/Wine sandbox.md",
+        "wiki/sources/extreme-injector repo.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "extreme-injector/tests/uidrive.c"
+    },
+    "src-fb8231275e21df21f245": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "8a48cdbf3605baf30809ae01e2d7bd7cee1658a3fc8d72445cc1122100f4fa98",
+      "independence_key": "win11 notes",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/8a48cdbf3605baf30809ae01e2d7bd7cee1658a3fc8d72445cc1122100f4fa98.md"
+      },
+      "pages": [
+        "wiki/entities/Windows 11 VM.md",
+        "wiki/sources/win11 notes.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "win11/README.md"
+    },
+    "src-fb825a4d9b5e0020c66e": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "4635acbebb5e6f9922ddca9d880e1b40083b38355040d65057880603daac857d",
+      "independence_key": "blog",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/4635acbebb5e6f9922ddca9d880e1b40083b38355040d65057880603daac857d.md"
+      },
+      "pages": [
+        "wiki/entities/Blog.md",
+        "wiki/sources/Blog files.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "_templates/project-recap.md"
+    },
+    "src-fe34c2d7b100c4884ff9": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "efdb5d54f7cc867213634ac9855b7ace06a33fe52fe8c45d76143df5a2971a8c",
+      "independence_key": "win11 notes",
+      "ingested_at": "2026-12-29",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/efdb5d54f7cc867213634ac9855b7ace06a33fe52fe8c45d76143df5a2971a8c.md"
+      },
+      "pages": [
+        "wiki/concepts/virtiofsd crash.md",
+        "wiki/sources/win11 notes.md"
+      ],
+      "refresh_due": "2027-06-29",
+      "retrieved_at": "2026-12-29",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "win11/qemu/README.md"
+    }
+  }
+}

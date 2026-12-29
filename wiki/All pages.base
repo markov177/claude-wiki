@@ -1,0 +1,85 @@
+filters:
+  or:
+    - file.inFolder("wiki/concepts")
+    - file.inFolder("wiki/entities")
+    - file.inFolder("wiki/sources")
+formulas:
+  topic: if(file.hasTag("unreal"), "Unreal modding", if(file.hasTag("reverse-engineering"), "Reverse engineering", if(file.hasTag("android"), "Android and PC", if(file.hasTag("windows", "wine"), "Windows and Wine", if(file.hasTag("vibecoding"), "Vibecoding", if(file.hasTag("claude-code"), "Claude Code", if(file.hasTag("linux"), "Linux", "Other")))))))
+  kind: if(type == "entity", "Tool or project", if(type == "concept", "Technique or lesson", "Source"))
+properties:
+  file.name:
+    displayName: Page
+  formula.topic:
+    displayName: Topic
+  formula.kind:
+    displayName: Kind
+  note.status:
+    displayName: Status
+  note.updated:
+    displayName: Updated
+  note.tags:
+    displayName: Tags
+views:
+  - type: table
+    name: By topic
+    filters:
+      and:
+        - type != "source"
+    groupBy:
+      property: formula.topic
+      direction: ASC
+    order:
+      - file.name
+      - formula.kind
+      - status
+      - tags
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Tools and projects
+    filters:
+      and:
+        - type == "entity"
+    order:
+      - file.name
+      - formula.topic
+      - status
+      - updated
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Techniques and lessons
+    filters:
+      and:
+        - type == "concept"
+    order:
+      - file.name
+      - formula.topic
+      - updated
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: In progress
+    filters:
+      and:
+        - type != "source"
+        - status == "developing"
+    order:
+      - file.name
+      - formula.topic
+      - updated
+  - type: table
+    name: Sources
+    filters:
+      and:
+        - type == "source"
+    order:
+      - file.name
+      - updated
+      - tags
+    sort:
+      - property: file.name
+        direction: ASC

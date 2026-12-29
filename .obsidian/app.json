@@ -1,0 +1,8 @@
+{
+  "newLinkFormat": "absolute",
+  "userIgnoreFilters": [
+    ".raw/",
+    ".vault-meta/"
+  ],
+  "alwaysUpdateLinks": true
+}

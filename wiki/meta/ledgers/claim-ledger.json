@@ -1,0 +1,1146 @@
+{
+  "claims": {
+    "clm-ai-code-signs": {
+      "assessment": "provisional",
+      "confidence": "low",
+      "evidence": [
+        {
+          "locator": "sections 1 to 9",
+          "relation": "supports",
+          "source_id": "src-6b2a5fe2ae5ea3cac71b"
+        }
+      ],
+      "location": {
+        "anchor": "What to look for",
+        "path": "wiki/concepts/Signs of AI-generated code.md"
+      },
+      "notes": "Based on one codebase.",
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "The listed patterns are typical of AI-generated code."
+    },
+    "clm-audiosep-cuda-mismatch": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "audio-separator 0.49.1",
+          "relation": "supports",
+          "source_id": "src-3f876300b31df5d7e181"
+        }
+      ],
+      "location": {
+        "anchor": "Package versions, and why it can be slow",
+        "path": "wiki/entities/audio-separator.md"
+      },
+      "notes": null,
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "The lock file of audio-separator 0.49.1 combines torch for CUDA 13 with ONNX Runtime for CUDA 12, so .onnx models run on the processor."
+    },
+    "clm-audiosep-ort-132": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "audio-separator 0.49.1",
+          "relation": "supports",
+          "source_id": "src-3f876300b31df5d7e181"
+        }
+      ],
+      "location": {
+        "anchor": "Package versions, and why it can be slow",
+        "path": "wiki/entities/audio-separator.md"
+      },
+      "notes": "Tested as an overlay, not installed in the environment.",
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "ONNX Runtime 1.32.0 makes .onnx models run on the graphics card next to torch 2.13."
+    },
+    "clm-audiosep-quality": {
+      "assessment": "unsupported",
+      "confidence": "unknown",
+      "evidence": [
+        {
+          "locator": "#14",
+          "relation": "context",
+          "source_id": "src-504ccbcbc65a52bc553a"
+        }
+      ],
+      "location": {
+        "anchor": "audio-separator",
+        "path": "wiki/entities/audio-separator.md"
+      },
+      "notes": "Only a generated sound was tested.",
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "audio-separator separates real music as well as UVR does."
+    },
+    "clm-blog-purpose": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "introduction",
+          "relation": "supports",
+          "source_id": "src-db0e33da88260644c75b"
+        },
+        {
+          "locator": "whole post",
+          "relation": "supports",
+          "source_id": "src-8a60df7b6731f1392a01"
+        },
+        {
+          "locator": "Goal: short, human-readable, high level",
+          "relation": "contradicts",
+          "source_id": "src-6a336426c793f2b560e0"
+        }
+      ],
+      "location": {
+        "anchor": "Blog",
+        "path": "wiki/entities/Blog.md"
+      },
+      "notes": "The first brief asked for short, high-level posts. This was changed on 2026-12-18.",
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "The blog is documentation and a timeline for its owner, not written to interest others."
+    },
+    "clm-blog-skill-no-push": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "Rules",
+          "relation": "supports",
+          "source_id": "src-995d27d25be4c1a29df9"
+        },
+        {
+          "locator": "Purpose",
+          "relation": "supports",
+          "source_id": "src-a87a9db49de4be7ae3d3"
+        }
+      ],
+      "location": {
+        "anchor": "How a post gets made",
+        "path": "wiki/entities/Blog.md"
+      },
+      "notes": null,
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "The blog-wrapup skill never commits or pushes."
+    },
+    "clm-clang-cl-unsafe": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "section 7",
+          "relation": "supports",
+          "source_id": "src-47f1956c6b80d270ac9e"
+        },
+        {
+          "locator": "section 3",
+          "relation": "supports",
+          "source_id": "src-3e5c1557ee48aa3ae2d7"
+        }
+      ],
+      "location": {
+        "anchor": "Why not clang-cl?",
+        "path": "wiki/concepts/Building Windows C++ on Linux.md"
+      },
+      "notes": null,
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "A clang-cl build of UE5CEDumper misses memory errors that Microsoft's compiler catches."
+    },
+    "clm-gow-linux-build": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "Recap (2026-12-12)",
+          "relation": "supports",
+          "source_id": "src-275ea7242c17c74cfad0"
+        }
+      ],
+      "location": {
+        "anchor": "What was done",
+        "path": "wiki/entities/God of War PC port.md"
+      },
+      "notes": null,
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "The local gow-pc-port checkout builds on Linux after a fix to gs_stage.cpp."
+    },
+    "clm-hud-degrades": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "introduction",
+          "relation": "supports",
+          "source_id": "src-76ac692e98d7d107595b"
+        }
+      ],
+      "location": {
+        "anchor": "If it looks wrong",
+        "path": "wiki/entities/claude-hud-wrap.md"
+      },
+      "notes": null,
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "If claude-hud's output format changes, a rewrite stops applying without an error."
+    },
+    "clm-input-remapper-leftover": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "#2 and #6",
+          "relation": "supports",
+          "source_id": "src-796769d592bf7c4d3db4"
+        }
+      ],
+      "location": {
+        "anchor": "If a button does nothing",
+        "path": "wiki/concepts/Mouse buttons under X11.md"
+      },
+      "notes": null,
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "input-remapper's service keeps running after its package is removed."
+    },
+    "clm-kismet-switch": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "Reading Blueprint logic, step 3",
+          "relation": "supports",
+          "source_id": "src-c1ef1f16cc8610c10c85"
+        },
+        {
+          "locator": "CanPerfectDefense was misread",
+          "relation": "supports",
+          "source_id": "src-1867a99dae491785daa8"
+        }
+      ],
+      "location": {
+        "anchor": "The trap: switches read backwards",
+        "path": "wiki/concepts/Reading Blueprint logic.md"
+      },
+      "notes": null,
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "In Blueprint bytecode, 'if not (x != v) goto L' means that case v goes to L."
+    },
+    "clm-mathjax-pdf-route": {
+      "assessment": "unsupported",
+      "confidence": "unknown",
+      "evidence": [
+        {
+          "locator": "sections 3 and 7",
+          "relation": "context",
+          "source_id": "src-50f078dd546dd2c9da62"
+        }
+      ],
+      "location": {
+        "anchor": "Planned: pages and PDF",
+        "path": "wiki/entities/MathJax Preview.md"
+      },
+      "notes": "To be tested in the brief's first milestone.",
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "Printing from WebKitGTK is a workable way to export PDFs from MathJax Preview."
+    },
+    "clm-nested-decodeassists": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "Patched KVM modules via DKMS",
+          "relation": "supports",
+          "source_id": "src-1790b4d156631a997852"
+        }
+      ],
+      "location": {
+        "anchor": "The fix",
+        "path": "wiki/concepts/Nested virtualization in WSL.md"
+      },
+      "notes": null,
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "Hyper-V offers nested virtualization in the VM once KVM passes on DecodeAssists."
+    },
+    "clm-pbzs-key-method": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "2. The save key",
+          "relation": "supports",
+          "source_id": "src-f87e797b83591ce5fa7d"
+        },
+        {
+          "locator": "find_key",
+          "relation": "supports",
+          "source_id": "src-5e160db372350b1e0155"
+        }
+      ],
+      "location": {
+        "anchor": "The key",
+        "path": "wiki/concepts/Phantom Blade Zero save format.md"
+      },
+      "notes": null,
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "The save key is the XOR of two 32-byte halves stored just after a fixed text in PBZ.exe."
+    },
+    "clm-pbzs-key-same": {
+      "assessment": "provisional",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "locator": "2. The save key",
+          "relation": "supports",
+          "source_id": "src-f87e797b83591ce5fa7d"
+        }
+      ],
+      "location": {
+        "anchor": "The key",
+        "path": "wiki/concepts/Phantom Blade Zero save format.md"
+      },
+      "notes": "Seen on two builds only.",
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "Game updates move the key material but do not change the key."
+    },
+    "clm-pbzs-loads-in-game": {
+      "assessment": "unsupported",
+      "confidence": "unknown",
+      "evidence": [
+        {
+          "locator": "Process, step 7",
+          "relation": "context",
+          "source_id": "src-f0bba9a63a2561486cde"
+        }
+      ],
+      "location": {
+        "anchor": "pbzsav",
+        "path": "wiki/entities/pbzsav.md"
+      },
+      "notes": "No source records an in-game test.",
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "A save edited and repacked with these tools loads in the game."
+    },
+    "clm-pbzs-tag-first": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "3. Block layout detail",
+          "relation": "supports",
+          "source_id": "src-f87e797b83591ce5fa7d"
+        },
+        {
+          "locator": "open_block",
+          "relation": "supports",
+          "source_id": "src-524e44348fcd6b2dbaf0"
+        }
+      ],
+      "location": {
+        "anchor": "Layout",
+        "path": "wiki/concepts/Phantom Blade Zero save format.md"
+      },
+      "notes": null,
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "PBZS blocks store the AES-GCM tag before the encrypted data."
+    },
+    "clm-phone-away": {
+      "assessment": "unsupported",
+      "confidence": "unknown",
+      "evidence": [
+        {
+          "locator": "#81 and #87",
+          "relation": "context",
+          "source_id": "src-7ef97e9e3ac7329f5c45"
+        }
+      ],
+      "location": {
+        "anchor": "android-phone: Claude without a cable",
+        "path": "wiki/concepts/Android phone and PC.md"
+      },
+      "notes": "Not tried.",
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "android-phone works away from home, over mobile data."
+    },
+    "clm-phone-kdeconnect": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "#20",
+          "relation": "supports",
+          "source_id": "src-b266aac663a536ad39eb"
+        }
+      ],
+      "location": {
+        "anchor": "KDE Connect: notifications",
+        "path": "wiki/concepts/Android phone and PC.md"
+      },
+      "notes": "A test notification arrived. A real login code was not tried.",
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "KDE Connect shows the phone's notifications on the PC."
+    },
+    "clm-phone-tailscale-server": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "#75 to #81",
+          "relation": "supports",
+          "source_id": "src-7ef97e9e3ac7329f5c45"
+        }
+      ],
+      "location": {
+        "anchor": "android-phone: Claude without a cable",
+        "path": "wiki/concepts/Android phone and PC.md"
+      },
+      "notes": "Tested at home over Wi-Fi.",
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "android-phone works over Tailscale without a cable, also after the phone restarts."
+    },
+    "clm-phone-tunnel-bootloader": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "#2",
+          "relation": "supports",
+          "source_id": "src-b266aac663a536ad39eb"
+        }
+      ],
+      "location": {
+        "anchor": "Choices, and why",
+        "path": "wiki/concepts/Android phone and PC.md"
+      },
+      "notes": null,
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "The app's own tunnel refuses phones with an unlocked bootloader."
+    },
+    "clm-phone-usb-error71": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "#4 to #7",
+          "relation": "supports",
+          "source_id": "src-7ef97e9e3ac7329f5c45"
+        }
+      ],
+      "location": {
+        "anchor": "If a phone keeps disconnecting",
+        "path": "wiki/concepts/Android phone and PC.md"
+      },
+      "notes": null,
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "The disconnecting phone was caused by an unreliable USB port, not by a missing udev rule."
+    },
+    "clm-pmscan-dropped": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "What it is; Status and links",
+          "relation": "supports",
+          "source_id": "src-9b7007f80a544ef44d75"
+        }
+      ],
+      "location": {
+        "anchor": "pmscan",
+        "path": "wiki/entities/pmscan.md"
+      },
+      "notes": null,
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "pmscan worked, but was abandoned on 2026-12-27."
+    },
+    "clm-proj-registry-only": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "introduction",
+          "relation": "supports",
+          "source_id": "src-40e57b5790b316daf2d8"
+        }
+      ],
+      "location": {
+        "anchor": "Using it",
+        "path": "wiki/entities/proj.md"
+      },
+      "notes": null,
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "proj never commits, pushes, moves or deletes anything, and add and set write only to the registry."
+    },
+    "clm-proj-tui-open": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "What I asked for",
+          "relation": "supports",
+          "source_id": "src-d4de228806b967ba911b"
+        }
+      ],
+      "location": {
+        "anchor": "Planned",
+        "path": "wiki/entities/proj.md"
+      },
+      "notes": null,
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "What the planned full-screen version of proj shows and does is not settled."
+    },
+    "clm-project-folder-fixed": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "Projects and the registry",
+          "relation": "supports",
+          "source_id": "src-8592f4c4a6637b15ba58"
+        },
+        {
+          "locator": "What I decided",
+          "relation": "supports",
+          "source_id": "src-4b634fc34a1da330e8fc"
+        }
+      ],
+      "location": {
+        "anchor": "Why",
+        "path": "wiki/concepts/Project workflow.md"
+      },
+      "notes": null,
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "A project's folder never moves; its group is a field in the registry."
+    },
+    "clm-project-user-starts": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "introduction",
+          "relation": "supports",
+          "source_id": "src-8592f4c4a6637b15ba58"
+        }
+      ],
+      "location": {
+        "anchor": "The steps",
+        "path": "wiki/concepts/Project workflow.md"
+      },
+      "notes": null,
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "Kickoff and wrapup run only when the user types them."
+    },
+    "clm-ps2-recomp-identical": {
+      "assessment": "provisional",
+      "confidence": "low",
+      "evidence": [
+        {
+          "locator": "ps2/",
+          "relation": "supports",
+          "source_id": "src-131b5cf8b8610f87c230"
+        },
+        {
+          "locator": "introduction and first steps",
+          "relation": "context",
+          "source_id": "src-79958396168ec7e5398d"
+        }
+      ],
+      "location": {
+        "anchor": "Planned: checking the recompiler",
+        "path": "wiki/entities/God of War PC port.md"
+      },
+      "notes": "Not checked here yet.",
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "The Rust ps2_recomp produces the same C++ as PS2Recomp, byte for byte."
+    },
+    "clm-second-crash-cause": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "The brief's later crash",
+          "relation": "supports",
+          "source_id": "src-3cf2d90542af7193474c"
+        },
+        {
+          "locator": "The Wine crash",
+          "relation": "contradicts",
+          "source_id": "src-a355cfaf6cf1c72751a6"
+        }
+      ],
+      "location": {
+        "anchor": "What the wrong turns taught",
+        "path": "wiki/concepts/Executable self-check.md"
+      },
+      "notes": "The contradicting source is an earlier theory, disproved by the tests.",
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "The second crash came from de4dotEx treating unknown array sizes as 0, not from the order of patching and deobfuscating."
+    },
+    "clm-selfcheck-any-byte": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "Test results",
+          "relation": "supports",
+          "source_id": "src-3cf2d90542af7193474c"
+        },
+        {
+          "locator": "Summary",
+          "relation": "supports",
+          "source_id": "src-a355cfaf6cf1c72751a6"
+        }
+      ],
+      "location": {
+        "anchor": "What was tested",
+        "path": "wiki/concepts/Executable self-check.md"
+      },
+      "notes": null,
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "Changing any byte of Extreme Injector 3.7.3 stops it at startup."
+    },
+    "clm-selfcheck-slot": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "The hidden method",
+          "relation": "supports",
+          "source_id": "src-3cf2d90542af7193474c"
+        },
+        {
+          "locator": "checksum",
+          "relation": "supports",
+          "source_id": "src-3c547ae350f6bfafedf2"
+        }
+      ],
+      "location": {
+        "anchor": "How it works",
+        "path": "wiki/concepts/Executable self-check.md"
+      },
+      "notes": null,
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "The self-check compares a SHA-512 based sum of the file, minus a 4-byte slot, with the value in that slot."
+    },
+    "clm-tk9-dnd-package": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "Tk 9 (Python 3.11.18)",
+          "relation": "supports",
+          "source_id": "src-3f876300b31df5d7e181"
+        },
+        {
+          "locator": "#2, option B",
+          "relation": "contradicts",
+          "source_id": "src-504ccbcbc65a52bc553a"
+        }
+      ],
+      "location": {
+        "anchor": "A new program",
+        "path": "wiki/concepts/Tkinter with uv's Python.md"
+      },
+      "notes": "Loading was tested, not dropping a file.",
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "tkinterdnd2 0.7.0 loads on Tk 9 without being built from source."
+    },
+    "clm-uassettool-non-ascii": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "Setup",
+          "relation": "supports",
+          "source_id": "src-bae142873d3b2f9bd7b6"
+        }
+      ],
+      "location": {
+        "anchor": "Known problem: non-ASCII names",
+        "path": "wiki/entities/uassettool.md"
+      },
+      "notes": null,
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "fromjson fails on unversioned assets whose property names in the .usmap are not ASCII."
+    },
+    "clm-uassettool-overwrites": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "cmd_set",
+          "relation": "supports",
+          "source_id": "src-631092de9c5c20dd4c30"
+        }
+      ],
+      "location": {
+        "anchor": "Files get overwritten",
+        "path": "wiki/entities/uassettool.md"
+      },
+      "notes": null,
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "uassettool set writes over its input file unless -o is given."
+    },
+    "clm-ue5ced-pipes": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "section 2",
+          "relation": "supports",
+          "source_id": "src-47f1956c6b80d270ac9e"
+        }
+      ],
+      "location": {
+        "anchor": "How it was made to work",
+        "path": "wiki/entities/UE5CEDumper.md"
+      },
+      "notes": null,
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "Wine can't list named pipes, and the pipe-probe patch works around that."
+    },
+    "clm-ue5ced-proton": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "sections 3 and 4",
+          "relation": "supports",
+          "source_id": "src-47f1956c6b80d270ac9e"
+        }
+      ],
+      "location": {
+        "anchor": "UE5CEDumper",
+        "path": "wiki/entities/UE5CEDumper.md"
+      },
+      "notes": null,
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "UE5CEDumper's MCP server works under Proton with games on Unreal 4.27 and 5.6."
+    },
+    "clm-usmap-tools-agree": {
+      "assessment": "accepted",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "locator": "Dumper-7 compared with UE4SS",
+          "relation": "supports",
+          "source_id": "src-1867a99dae491785daa8"
+        }
+      ],
+      "location": {
+        "anchor": "Dumper-7 or UE4SS?",
+        "path": "wiki/concepts/usmap file.md"
+      },
+      "notes": "Compared on one game.",
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "Dumper-7 and UE4SS produce the same .usmap content for a game's C++ types."
+    },
+    "clm-uv-tk-preload": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "whole file",
+          "relation": "supports",
+          "source_id": "src-06860cc750ac9ecac22f"
+        },
+        {
+          "locator": "Two copies of Xlib",
+          "relation": "supports",
+          "source_id": "src-3f876300b31df5d7e181"
+        }
+      ],
+      "location": {
+        "anchor": "Drag and drop crashes: \"Unknown sequence number\"",
+        "path": "wiki/concepts/Tkinter with uv's Python.md"
+      },
+      "notes": null,
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "Loading the system's Tcl and Tk first, with their script folders set, stops the drag and drop crash."
+    },
+    "clm-uv-tk-two-xlibs": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "Problem 2",
+          "relation": "supports",
+          "source_id": "src-497b5066985795ce0a4b"
+        },
+        {
+          "locator": "Two copies of Xlib",
+          "relation": "supports",
+          "source_id": "src-3f876300b31df5d7e181"
+        }
+      ],
+      "location": {
+        "anchor": "Drag and drop crashes: \"Unknown sequence number\"",
+        "path": "wiki/concepts/Tkinter with uv's Python.md"
+      },
+      "notes": null,
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "Drag and drop crashes under uv's Tk 8.6 because Xlib is built into that Tk and the library loads a second one."
+    },
+    "clm-uv-tk-version": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "Problem 1",
+          "relation": "supports",
+          "source_id": "src-497b5066985795ce0a4b"
+        },
+        {
+          "locator": "Tk in uv's Python builds",
+          "relation": "supports",
+          "source_id": "src-3f876300b31df5d7e181"
+        }
+      ],
+      "location": {
+        "anchor": "Which Tk do I have?",
+        "path": "wiki/concepts/Tkinter with uv's Python.md"
+      },
+      "notes": null,
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "uv's Python 3.11.13 has Tk 8.6, and its 3.11.14 and later builds have Tk 9."
+    },
+    "clm-uvr-deletes-txt": {
+      "assessment": "provisional",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "locator": "#8",
+          "relation": "supports",
+          "source_id": "src-504ccbcbc65a52bc553a"
+        }
+      ],
+      "location": {
+        "anchor": "Why not UVR itself?",
+        "path": "wiki/entities/audio-separator.md"
+      },
+      "notes": "From the code and from files that vanished after a test run. UVR's folder is gone, so it can't be tested again.",
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "UVR deletes the .txt files in its own folder when it starts."
+    },
+    "clm-virtiofsd-empty-name": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "Cause",
+          "relation": "supports",
+          "source_id": "src-fe34c2d7b100c4884ff9"
+        }
+      ],
+      "location": {
+        "anchor": "What happened",
+        "path": "wiki/concepts/virtiofsd crash.md"
+      },
+      "notes": null,
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "virtiofsd 1.15.0 exits when the guest looks up an empty file name."
+    },
+    "clm-virtiofsd-patch-windows": {
+      "assessment": "unsupported",
+      "confidence": "unknown",
+      "evidence": [
+        {
+          "locator": "Reference: patch for 1.15.0",
+          "relation": "context",
+          "source_id": "src-fe34c2d7b100c4884ff9"
+        }
+      ],
+      "location": {
+        "anchor": "Is there a proper fix?",
+        "path": "wiki/concepts/virtiofsd crash.md"
+      },
+      "notes": "Never run against the Windows guest.",
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "The patched virtiofsd 1.15.0 fixes the hang in the Windows VM."
+    },
+    "clm-vm-arp-cause": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "Network fix",
+          "relation": "supports",
+          "source_id": "src-3e832afefd25e25c8fca"
+        }
+      ],
+      "location": {
+        "anchor": "Problems that were solved",
+        "path": "wiki/entities/Windows 11 VM.md"
+      },
+      "notes": null,
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "The VM lost its internet connection when replies arrived over Wi-Fi instead of Ethernet."
+    },
+    "clm-vm-arp-fix": {
+      "assessment": "provisional",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "locator": "Network fix",
+          "relation": "supports",
+          "source_id": "src-3e832afefd25e25c8fca"
+        }
+      ],
+      "location": {
+        "anchor": "Problems that were solved",
+        "path": "wiki/entities/Windows 11 VM.md"
+      },
+      "notes": "16 of 16 checks passed over about 4 minutes.",
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "The two arp settings keep the VM's internet connection stable."
+    },
+    "clm-vmrun-windows": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "GUI: a hand-written gexec script or vmrun.sh",
+          "relation": "supports",
+          "source_id": "src-c104bdfa1d7063583d3f"
+        }
+      ],
+      "location": {
+        "anchor": "vmrun.sh: programs with windows",
+        "path": "wiki/concepts/Running Windows programs from Linux.md"
+      },
+      "notes": null,
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "vmrun.sh captures a late popup and a window opened by a second program."
+    },
+    "clm-wine-company-name": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "section 5",
+          "relation": "supports",
+          "source_id": "src-47f1956c6b80d270ac9e"
+        }
+      ],
+      "location": {
+        "anchor": "The rule",
+        "path": "wiki/concepts/Wine DLL loading.md"
+      },
+      "notes": "Tested with GE-Proton11-12. Other Wine builds may differ.",
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "Wine prefers a DLL in the game folder over its own if the DLL names a company other than Microsoft."
+    },
+    "clm-wine-fkeys": {
+      "assessment": "provisional",
+      "confidence": "low",
+      "evidence": [
+        {
+          "locator": "#10",
+          "relation": "context",
+          "source_id": "src-796769d592bf7c4d3db4"
+        }
+      ],
+      "location": {
+        "anchor": "In games under Wine",
+        "path": "wiki/concepts/Mouse buttons under X11.md"
+      },
+      "notes": "Read from Wine's source code. Not tried.",
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "Wine passes F13 to F24 on to Windows programs, so AutoHotkey can use them."
+    },
+    "clm-winrar-ad-removed": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "Verification",
+          "relation": "supports",
+          "source_id": "src-762bcc3c1aa369fbeed1"
+        }
+      ],
+      "location": {
+        "anchor": "What was tested",
+        "path": "wiki/entities/WinRAR nag patch.md"
+      },
+      "notes": null,
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "The patched WinRAR 6.24 shows no ad window under Wine, online or offline."
+    },
+    "clm-winrar-dialog-removed": {
+      "assessment": "provisional",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "locator": "The patch",
+          "relation": "supports",
+          "source_id": "src-762bcc3c1aa369fbeed1"
+        }
+      ],
+      "location": {
+        "anchor": "What was tested",
+        "path": "wiki/entities/WinRAR nag patch.md"
+      },
+      "notes": "From the disassembly only; the dialog never appeared in a test.",
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "The patch stops the 'Please purchase WinRAR license' dialog."
+    },
+    "clm-winrar-real-windows": {
+      "assessment": "unsupported",
+      "confidence": "unknown",
+      "evidence": [
+        {
+          "locator": "Wrapup, Not done",
+          "relation": "context",
+          "source_id": "src-3d740c32ff39f703aa7d"
+        }
+      ],
+      "location": {
+        "anchor": "WinRAR nag patch",
+        "path": "wiki/entities/WinRAR nag patch.md"
+      },
+      "notes": "Never tested.",
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "The patched WinRAR works on real Windows."
+    },
+    "clm-x11-fkeys-option": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "#10 to #13",
+          "relation": "supports",
+          "source_id": "src-796769d592bf7c4d3db4"
+        }
+      ],
+      "location": {
+        "anchor": "2. Give the keys their names",
+        "path": "wiki/concepts/Mouse buttons under X11.md"
+      },
+      "notes": null,
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "The X11 option fkeys:basic_13-24 makes F13 to F24 plain keys, and localectl keeps it after a restart."
+    },
+    "clm-xfce-mouse-shortcuts": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "#11 and #13",
+          "relation": "supports",
+          "source_id": "src-796769d592bf7c4d3db4"
+        }
+      ],
+      "location": {
+        "anchor": "The idea",
+        "path": "wiki/concepts/Mouse buttons under X11.md"
+      },
+      "notes": "Tested by markov.",
+      "reviewed_at": "2026-12-29",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "Mouse buttons that send F13 to F16 can run commands as XFCE shortcuts."
+    }
+  },
+  "generated_at": "2026-12-29T17:12:41Z",
+  "schema": "claude-obsidian.claim-ledger.v1"
+}
