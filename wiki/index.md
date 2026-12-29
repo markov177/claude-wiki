@@ -11,10 +11,19 @@ tags:
 
 # Wiki Index
 
-This catalog is updated by completed knowledge operations.
+This is markov's personal wiki of software tools, techniques and lessons. It covers reverse engineering, game modding, running Windows programs on Linux, and working with Claude Code. Its purpose is to keep what each project taught, so that it doesn't have to be worked out again.
 
-Start with [[overview|Vault overview]]. See [[hot|Recent context]] and
-[[log|Operation history]] for completed work.
+It follows Andrej Karpathy's [LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) idea. An AI that searches a pile of documents starts from scratch with every question. Here, Claude Code reads each source, works it into a set of linked pages, and keeps those pages up to date. The wiki grows with every source instead of being worked out again each time.
+
+markov chooses the sources and decides what goes in. Claude does the writing, linking and bookkeeping, which is the part that makes people give up on wikis.
+
+There are three layers:
+
+- **Sources**: project notes, code and Claude Code sessions. They are kept as they were and aren't published. The pages under [[#Sources]] say what each one is.
+- **The wiki**: pages about techniques and lessons ([[#Concepts]]) and about tools and projects ([[#Entities]]).
+- **The rules**: a `CLAUDE.md` file that tells Claude how to add to the wiki.
+
+Start with the [[overview|Vault overview]], which lists all pages by topic. [[hot|Recent context]] has the short version, and [[log|Operation history]] shows what was added and when.
 
 ## Sources
 

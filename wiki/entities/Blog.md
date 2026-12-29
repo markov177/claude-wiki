@@ -68,7 +68,7 @@ Both are for you. They answer different questions:
 | Question | What did I do, when and why? | How does it work, and how do I use it? |
 | One page is about | A project | A tool, a technique or a lesson |
 | Over time | A post belongs to its date | Pages are kept up to date |
-| Who can see it | Everyone | Only you |
+| Who can see it | Everyone | Everyone, since 2026-12-29 |
 
 So a wiki page doesn't retell a project. It links to the post.
 
