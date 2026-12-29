@@ -1,9 +1,0 @@
-// Cloudflare Workers: serve the site that site/build.sh makes. There is no Worker code.
-{
-  "name": "claude-wiki",
-  "compatibility_date": "2026-12-01",
-  "assets": {
-    "directory": "./site/public",
-    "not_found_handling": "404-page"
-  }
-}

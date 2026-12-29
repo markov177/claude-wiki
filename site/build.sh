@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Build the wiki as a static site in site/public, with a pinned Quartz.
-# Cloudflare runs this too (see wrangler.jsonc). Only wiki/ is published, and wiki/ itself is never changed.
+# Cloudflare Pages runs this too. Only wiki/ is published, and wiki/ itself is never changed.
 #   site/build.sh           build
 #   site/build.sh --serve   build, then preview on http://localhost:8080
 set -euo pipefail

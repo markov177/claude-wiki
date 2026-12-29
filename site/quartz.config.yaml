@@ -8,7 +8,7 @@ configuration:
   prefetch: viewport
   locale: en-US
   # Used for the sitemap and RSS feed. Change it if the site gets another address.
-  baseUrl: claude-wiki.pages.dev
+  baseUrl: claude-wiki-cl8.pages.dev
   ignorePatterns: []
   theme:
     fontOrigin: googleFonts

@@ -41,4 +41,3 @@ copilot/
 # Site build.
 site/.quartz/
 site/public/
-.wrangler/
