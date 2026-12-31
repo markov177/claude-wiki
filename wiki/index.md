@@ -3,7 +3,7 @@ type: meta
 title: Wiki Index
 status: evergreen
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-31
 tags:
   - meta
   - index
@@ -62,6 +62,7 @@ Start with the [[overview|Vault overview]], which lists all pages by topic. [[ho
 - [[wiki/concepts/Project workflow|Project workflow]]: from brief to kickoff to wrapup
 - [[wiki/concepts/Mouse buttons under X11|Mouse buttons under X11]]: make extra mouse buttons run commands in XFCE
 - [[wiki/concepts/Android phone and PC|Android phone and PC]]: which tool for notifications, control and Claude, and how it is set up
+- [[wiki/concepts/AppImage in a fixed folder|AppImage in a fixed folder]]: why Miyo's command kept breaking, and how to give an AppImage's files a path that lasts
 
 ## Entities
 

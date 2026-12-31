@@ -3,7 +3,7 @@ type: meta
 title: Wiki Log
 status: evergreen
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-31
 tags:
   - meta
   - log
@@ -14,6 +14,12 @@ tags:
 Newest completed operations appear first.
 
 Navigation: [[index|Wiki index]] · [[overview|Vault overview]] · [[hot|Recent context]]
+
+## [2026-12-31] save | AppImage in a fixed folder
+
+- Operation: `save-20261231-appimage`
+- New page: [[AppImage in a fixed folder]]
+- From a Claude Code session about Miyo's local MCP server. The session itself was not kept as a source.
 
 ## [2026-12-29] ingest | Android phone and PC
 
