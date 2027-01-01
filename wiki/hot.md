@@ -15,10 +15,11 @@ Navigation: [[index|Wiki index]] · [[overview|Vault overview]] · [[log|Operati
 
 ## Last Updated
 
-2026-12-31: kittydbg, which shows a debugger in kitty panes.
+2026-12-31: installing software during Windows Setup.
 
 ## Key Recent Facts
 
+- [[Installing software during Windows Setup]]: files go in `sources/$OEM$/$1` on the ISO. `SetupComplete.cmd` runs as SYSTEM, first-logon commands as the user.
 - [[kittydbg]]: registers, stack and code of gdb or lldb in fixed kitty panes. Restart kitty after turning on remote control.
 - [[AppImage in a fixed folder]]: `TMPDIR` and `NO_CLEANUP` in the launcher keep Miyo's command and MCP server working.
 - [[Android phone and PC]]: KDE Connect for notifications, Pinky over USB, `android-phone` over Tailscale.
@@ -45,7 +46,7 @@ Navigation: [[index|Wiki index]] · [[overview|Vault overview]] · [[log|Operati
 
 ## Recent Changes
 
-- Added a page on kittydbg, and a source page.
+- Added a page on Windows Setup, and a source page.
 
 ## Active Threads
 

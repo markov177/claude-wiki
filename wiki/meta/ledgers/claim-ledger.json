@@ -1060,6 +1060,56 @@
       "supersedes": null,
       "text": "vmrun.sh captures a late popup and a window opened by a second program."
     },
+    "clm-windows-oem-folder": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "Log of an install on 2026-10-15",
+          "relation": "supports",
+          "source_id": "src-c4c6ca50df942c732d6e"
+        },
+        {
+          "locator": "17:51 and 18:41",
+          "relation": "contradicts",
+          "source_id": "src-6648620534c92b34a88f"
+        }
+      ],
+      "location": {
+        "anchor": "Where the files go",
+        "path": "wiki/concepts/Installing software during Windows Setup.md"
+      },
+      "notes": "The chat gives another path. The log and the ISO decide.",
+      "reviewed_at": "2026-12-31",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "Windows Setup copies sources/$OEM$/$1 to C:\\ and sources/$OEM$/$$ to C:\\Windows."
+    },
+    "clm-windows-setupcomplete": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "Log of an install on 2026-10-15",
+          "relation": "supports",
+          "source_id": "src-c4c6ca50df942c732d6e"
+        },
+        {
+          "locator": "17:51",
+          "relation": "supports",
+          "source_id": "src-6648620534c92b34a88f"
+        }
+      ],
+      "location": {
+        "anchor": "When to run what",
+        "path": "wiki/concepts/Installing software during Windows Setup.md"
+      },
+      "notes": null,
+      "reviewed_at": "2026-12-31",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "Windows runs Windows/Setup/Scripts/SetupComplete.cmd by itself after Setup."
+    },
     "clm-wine-company-name": {
       "assessment": "accepted",
       "confidence": "high",
@@ -1099,6 +1149,26 @@
       "risk": "normal",
       "supersedes": null,
       "text": "Wine passes F13 to F24 on to Windows programs, so AutoHotkey can use them."
+    },
+    "clm-winget-first-logon": {
+      "assessment": "provisional",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "locator": "18:36",
+          "relation": "supports",
+          "source_id": "src-6648620534c92b34a88f"
+        }
+      ],
+      "location": {
+        "anchor": "winget",
+        "path": "wiki/concepts/Installing software during Windows Setup.md"
+      },
+      "notes": "Never tried. Needs the internet at that moment.",
+      "reviewed_at": "2026-12-31",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "winget can be installed during Windows Setup by running winget-install.ps1 from FirstLogonCommands."
     },
     "clm-winrar-ad-removed": {
       "assessment": "accepted",
@@ -1201,6 +1271,6 @@
       "text": "Mouse buttons that send F13 to F16 can run commands as XFCE shortcuts."
     }
   },
-  "generated_at": "2027-01-01T00:00:32Z",
+  "generated_at": "2027-01-01T00:37:25Z",
   "schema": "claude-obsidian.claim-ledger.v1"
 }

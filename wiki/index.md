@@ -44,6 +44,7 @@ Start with the [[overview|Vault overview]], which lists all pages by topic. [[ho
 - [[wiki/sources/g502-hub session|g502-hub session]]: getting the buttons of a Logitech mouse to work
 - [[wiki/sources/Phone sessions|Phone sessions]]: connecting an Android phone with the PC
 - [[wiki/sources/kittydbg session|kittydbg session]]: showing pwndbg's output in kitty panes
+- [[wiki/sources/Windows Setup chat|Windows Setup chat]]: adding software to a Windows install ISO, checked against real setup logs
 
 ## Concepts
 
@@ -64,6 +65,7 @@ Start with the [[overview|Vault overview]], which lists all pages by topic. [[ho
 - [[wiki/concepts/Mouse buttons under X11|Mouse buttons under X11]]: make extra mouse buttons run commands in XFCE
 - [[wiki/concepts/Android phone and PC|Android phone and PC]]: which tool for notifications, control and Claude, and how it is set up
 - [[wiki/concepts/AppImage in a fixed folder|AppImage in a fixed folder]]: why Miyo's command kept breaking, and how to give an AppImage's files a path that lasts
+- [[wiki/concepts/Installing software during Windows Setup|Installing software during Windows Setup]]: put files on the install ISO, and run commands at the right moment
 
 ## Entities
 

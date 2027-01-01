@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:00:32Z",
+  "generated_at": "2027-01-01T00:37:25Z",
   "schema": "claude-obsidian.source-ledger.v1",
   "sources": {
     "src-02b18bac366959b0cec9": {
@@ -679,6 +679,26 @@
       "review_status": "active",
       "supersedes": null,
       "title": "uassettool/uassettool.py"
+    },
+    "src-6648620534c92b34a88f": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "5328cf977eff7c5b6a9dc2cd7c779bc94368e00ef33778a850a130125ba1ddf2",
+      "independence_key": "Windows Setup chat",
+      "ingested_at": "2026-12-31",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/5328cf977eff7c5b6a9dc2cd7c779bc94368e00ef33778a850a130125ba1ddf2.md"
+      },
+      "pages": [
+        "wiki/concepts/Installing software during Windows Setup.md",
+        "wiki/sources/Windows Setup chat.md"
+      ],
+      "refresh_due": "2027-06-30",
+      "retrieved_at": "2026-12-31",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "Automating software installation during Windows Setup 2026-12-31.md"
     },
     "src-6a336426c793f2b560e0": {
       "authority": "primary",
@@ -1570,6 +1590,26 @@
       "review_status": "active",
       "supersedes": null,
       "title": "ue5cedumper/templates/game-workflow.md"
+    },
+    "src-c4c6ca50df942c732d6e": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "e9e2bed8fca8a8b3d931db64fc3347e2f705998189fe120b37be321a4987293c",
+      "independence_key": "windoze files",
+      "ingested_at": "2026-12-31",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/e9e2bed8fca8a8b3d931db64fc3347e2f705998189fe120b37be321a4987293c.md"
+      },
+      "pages": [
+        "wiki/concepts/Installing software during Windows Setup.md",
+        "wiki/sources/Windows Setup chat.md"
+      ],
+      "refresh_due": "2027-06-30",
+      "retrieved_at": "2026-12-31",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "windows setup checks 2026-12-31.md"
     },
     "src-c961669691effb73ff29": {
       "authority": "primary",

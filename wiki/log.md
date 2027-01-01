@@ -15,6 +15,13 @@ Newest completed operations appear first.
 
 Navigation: [[index|Wiki index]] · [[overview|Vault overview]] · [[hot|Recent context]]
 
+## [2026-12-31] ingest | Installing software during Windows Setup
+
+- Operation: `ingest-20261231-windows-setup`
+- New page: [[Installing software during Windows Setup]]
+- Source: [[Windows Setup chat]], read in full, and a check of the real ISO, answer files and setup logs.
+- The chat had a wrong path for the `$OEM$` folder, among other mistakes. The source page lists them.
+
 ## [2026-12-31] ingest | kittydbg
 
 - Operation: `ingest-20261231-kittydbg`
