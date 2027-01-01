@@ -69,13 +69,12 @@ Gather the sources yourself and put them in `inbox/`:
 5. **Choose the topic:** the technique or lesson that is useful again, not the program it
    was tried on. Say which topic you chose in the summary. Ask only if it is really unclear.
 
-Then carry on with the batch below.
+Then carry on as under "How a batch goes".
 
 ## Transcripts: clean them before reading
 
-When a source is a raw
-Claude Code session (`.jsonl`) or an Orca export of one, don't read the raw file. Clean it
-first, and use the result as the source:
+When a source is a raw Claude Code session (`.jsonl`) or an Orca export of one, don't read
+the raw file. Clean it first, and use the result as the source:
 
     python3 ~/coding/claude/work/wiki/clean_transcript.py SESSION "inbox/NAME transcript.md"
 
