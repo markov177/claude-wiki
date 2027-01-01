@@ -73,12 +73,12 @@ Then carry on as under "How a batch goes".
 
 ## Transcripts: clean them before reading
 
-When a source is a raw Claude Code session (`.jsonl`) or an Orca export of one, don't read
-the raw file. Clean it first, and use the result as the source:
+When a source is a raw Claude Code session (`.jsonl`), don't read the raw file. Clean it
+first, and use the result as the source:
 
-    python3 ~/coding/claude/work/wiki/clean_transcript.py SESSION "inbox/NAME transcript.md"
+    python3 tools/clean_transcript.py SESSION.jsonl "inbox/NAME transcript.md"
 
-It keeps what markov wrote, Claude's answers, and questions with their answers. It leaves
-out commands and their output. Go back for those only if a page needs something the
-conversation doesn't have, such as the text of a file that no longer exists. Write that to
-a file outside the vault with `--with command,output`, and search it instead of reading it all.
+It keeps what markov wrote, Claude's answers and plans, and questions with their answers.
+It leaves out commands and their output. If a page needs something the conversation
+doesn't have, such as the text of a file that no longer exists, search the `.jsonl` for it
+instead of reading it all.
