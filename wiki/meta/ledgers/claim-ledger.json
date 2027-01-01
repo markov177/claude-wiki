@@ -245,6 +245,46 @@
       "supersedes": null,
       "text": "In Blueprint bytecode, 'if not (x != v) goto L' means that case v goes to L."
     },
+    "clm-kitty-remote-control-restart": {
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "#1 to #3",
+          "relation": "supports",
+          "source_id": "src-9133fdfb21a144126ea1"
+        }
+      ],
+      "location": {
+        "anchor": "If it goes wrong",
+        "path": "wiki/entities/kittydbg.md"
+      },
+      "notes": "The panes were running from markov's next message on.",
+      "reviewed_at": "2026-12-31",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "kitty reads allow_remote_control only when it starts, so kittydbg fails with a JSONDecodeError until kitty is restarted."
+    },
+    "clm-kittydbg-lldb-panes": {
+      "assessment": "provisional",
+      "confidence": "low",
+      "evidence": [
+        {
+          "locator": "#34 and #36",
+          "relation": "context",
+          "source_id": "src-9133fdfb21a144126ea1"
+        }
+      ],
+      "location": {
+        "anchor": "Using it",
+        "path": "wiki/entities/kittydbg.md"
+      },
+      "notes": "Only tested with the panes swapped for files.",
+      "reviewed_at": "2026-12-31",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "kittydbg's pane layout works under pwndbg-lldb in kitty."
+    },
     "clm-mathjax-pdf-route": {
       "assessment": "unsupported",
       "confidence": "unknown",
@@ -604,6 +644,26 @@
       "risk": "normal",
       "supersedes": null,
       "text": "The Rust ps2_recomp produces the same C++ as PS2Recomp, byte for byte."
+    },
+    "clm-pwndbg-lldb-launcher": {
+      "assessment": "accepted",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "locator": "#34",
+          "relation": "supports",
+          "source_id": "src-9133fdfb21a144126ea1"
+        }
+      ],
+      "location": {
+        "anchor": "What was learned",
+        "path": "wiki/entities/kittydbg.md"
+      },
+      "notes": "Tested in a fake terminal on /bin/true.",
+      "reviewed_at": "2026-12-31",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "pwndbg-lldb reads no init file and needs the program name pwndbg-lldb, so kittydbg is hooked in through a launcher."
     },
     "clm-second-crash-cause": {
       "assessment": "accepted",
@@ -1141,6 +1201,6 @@
       "text": "Mouse buttons that send F13 to F16 can run commands as XFCE shortcuts."
     }
   },
-  "generated_at": "2026-12-29T17:12:41Z",
+  "generated_at": "2027-01-01T00:00:32Z",
   "schema": "claude-obsidian.claim-ledger.v1"
 }

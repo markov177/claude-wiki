@@ -15,10 +15,11 @@ Navigation: [[index|Wiki index]] · [[overview|Vault overview]] · [[log|Operati
 
 ## Last Updated
 
-2026-12-31: a page on keeping an AppImage unpacked, from the fix for Miyo.
+2026-12-31: kittydbg, which shows a debugger in kitty panes.
 
 ## Key Recent Facts
 
+- [[kittydbg]]: registers, stack and code of gdb or lldb in fixed kitty panes. Restart kitty after turning on remote control.
 - [[AppImage in a fixed folder]]: `TMPDIR` and `NO_CLEANUP` in the launcher keep Miyo's command and MCP server working.
 - [[Android phone and PC]]: KDE Connect for notifications, Pinky over USB, `android-phone` over Tailscale.
 - [[Mouse buttons under X11]]: the mouse sends F13 to F16, one X11 option names them, and XFCE runs the command.
@@ -44,7 +45,7 @@ Navigation: [[index|Wiki index]] · [[overview|Vault overview]] · [[log|Operati
 
 ## Recent Changes
 
-- Added a page on AppImages, with Miyo as the example.
+- Added a page on kittydbg, and a source page.
 
 ## Active Threads
 

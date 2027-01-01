@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T17:12:41Z",
+  "generated_at": "2027-01-01T00:00:32Z",
   "schema": "claude-obsidian.source-ledger.v1",
   "sources": {
     "src-02b18bac366959b0cec9": {
@@ -1040,6 +1040,26 @@
       "supersedes": null,
       "title": "claude-hud-wrap/config.jsonc"
     },
+    "src-9133fdfb21a144126ea1": {
+      "authority": "primary",
+      "content_kind": "document",
+      "content_sha256": "96297f99293c2b83f31a65d4a97b0bd78ed7f967cf383cdc30e0e7f641a532b2",
+      "independence_key": "kittydbg session",
+      "ingested_at": "2026-12-31",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/96297f99293c2b83f31a65d4a97b0bd78ed7f967cf383cdc30e0e7f641a532b2.md"
+      },
+      "pages": [
+        "wiki/entities/kittydbg.md",
+        "wiki/sources/kittydbg session.md"
+      ],
+      "refresh_due": "2027-06-30",
+      "retrieved_at": "2026-12-31",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "kittydbg transcript.md"
+    },
     "src-9151b7ae5a5f4d54d717": {
       "authority": "primary",
       "content_kind": "code",
@@ -1670,6 +1690,25 @@
       "review_status": "active",
       "supersedes": null,
       "title": "vibecoding/logitech-hub-linux/NOTES.md"
+    },
+    "src-da4e283441076fa90ab4": {
+      "authority": "synthetic",
+      "content_kind": "synthetic",
+      "content_sha256": "e157f118796c5b168da78c302d72072d6c04b3d5dfdd33d7605cd819721c00fb",
+      "independence_key": "kittydbg session",
+      "ingested_at": "2026-12-31",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/e157f118796c5b168da78c302d72072d6c04b3d5dfdd33d7605cd819721c00fb.md"
+      },
+      "pages": [
+        "wiki/sources/kittydbg session.md"
+      ],
+      "refresh_due": "2027-06-30",
+      "retrieved_at": "2026-12-31",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "findings-kittydbg-6af399.md"
     },
     "src-db0e33da88260644c75b": {
       "authority": "primary",

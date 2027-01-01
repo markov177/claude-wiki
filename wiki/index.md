@@ -43,6 +43,7 @@ Start with the [[overview|Vault overview]], which lists all pages by topic. [[ho
 - [[wiki/sources/Blog files|Blog files]]: the blog's notes, template, skill and posts
 - [[wiki/sources/g502-hub session|g502-hub session]]: getting the buttons of a Logitech mouse to work
 - [[wiki/sources/Phone sessions|Phone sessions]]: connecting an Android phone with the PC
+- [[wiki/sources/kittydbg session|kittydbg session]]: showing pwndbg's output in kitty panes
 
 ## Concepts
 
@@ -77,6 +78,7 @@ Start with the [[overview|Vault overview]], which lists all pages by topic. [[ho
 - [[wiki/entities/Windows 11 VM|Windows 11 VM]]: starting it, what's in it, and problems that were solved
 - [[wiki/entities/MathJax Preview|MathJax Preview]]: an editor for Markdown with math
 - [[wiki/entities/de4dotEx|de4dotEx]]: undo the obfuscation of .NET programs
+- [[wiki/entities/kittydbg|kittydbg]]: gdb and lldb with registers, stack and code in separate kitty panes
 - [[wiki/entities/audio-separator|audio-separator]]: split a song into vocals and instruments
 - [[wiki/entities/proj|proj]]: list your projects, see their state and run their programs
 - [[wiki/entities/Blog|Blog]]: recaps of finished projects, and how a post gets made

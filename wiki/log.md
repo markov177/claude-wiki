@@ -15,6 +15,13 @@ Newest completed operations appear first.
 
 Navigation: [[index|Wiki index]] · [[overview|Vault overview]] · [[hot|Recent context]]
 
+## [2026-12-31] ingest | kittydbg
+
+- Operation: `ingest-20261231-kittydbg`
+- New page: [[kittydbg]]
+- Source: [[kittydbg session]], read in full, with a summary of it from the inbox.
+- Left out: the program's own files, which are someone else's, and the talk about a rule for dotfiles.
+
 ## [2026-12-31] save | AppImage in a fixed folder
 
 - Operation: `save-20261231-appimage`
