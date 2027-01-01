@@ -2,8 +2,8 @@
 type: entity
 title: MathJax Preview
 status: developing
-created: 2026-12-29
-updated: 2026-12-29
+created: 2026-12-25
+updated: 2026-12-25
 tags:
   - linux
   - rust

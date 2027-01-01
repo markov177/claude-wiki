@@ -2,8 +2,8 @@
 type: entity
 title: proj
 status: mature
-created: 2026-12-29
-updated: 2026-12-29
+created: 2026-12-22
+updated: 2026-12-27
 tags:
   - claude-code
   - python

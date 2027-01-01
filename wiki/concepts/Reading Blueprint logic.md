@@ -2,8 +2,8 @@
 type: concept
 title: Reading Blueprint logic
 status: mature
-created: 2026-12-29
-updated: 2026-12-29
+created: 2026-11-27
+updated: 2026-11-29
 tags:
   - unreal
   - modding

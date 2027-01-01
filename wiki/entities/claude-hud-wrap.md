@@ -2,7 +2,7 @@
 type: entity
 title: claude-hud-wrap
 status: mature
-created: 2026-12-29
+created: 2026-12-14
 updated: 2026-12-29
 tags:
   - claude-code

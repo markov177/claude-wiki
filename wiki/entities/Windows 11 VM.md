@@ -2,7 +2,7 @@
 type: entity
 title: Windows 11 VM
 status: mature
-created: 2026-12-29
+created: 2026-12-09
 updated: 2026-12-29
 tags:
   - windows

@@ -2,8 +2,8 @@
 type: concept
 title: Android phone and PC
 status: mature
-created: 2026-12-29
-updated: 2026-12-29
+created: 2026-12-27
+updated: 2026-12-28
 tags:
   - android
   - linux

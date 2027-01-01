@@ -2,8 +2,8 @@
 type: source
 title: mathjax-preview repo
 status: active
-created: 2026-12-29
-updated: 2026-12-29
+created: 2026-12-25
+updated: 2026-12-25
 tags:
   - source
   - rust

@@ -2,8 +2,8 @@
 type: source
 title: kittydbg session
 status: active
-created: 2026-12-31
-updated: 2026-12-31
+created: 2026-11-13
+updated: 2026-11-13
 tags:
   - source
   - gdb

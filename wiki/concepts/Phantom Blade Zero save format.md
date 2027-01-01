@@ -2,8 +2,8 @@
 type: concept
 title: Phantom Blade Zero save format
 status: mature
-created: 2026-12-29
-updated: 2026-12-29
+created: 2026-11-15
+updated: 2026-11-22
 tags:
   - unreal
   - reverse-engineering

@@ -2,8 +2,8 @@
 type: concept
 title: Project workflow
 status: mature
-created: 2026-12-29
-updated: 2026-12-29
+created: 2026-12-14
+updated: 2026-12-27
 tags:
   - claude-code
   - workflow

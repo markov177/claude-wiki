@@ -2,8 +2,8 @@
 type: entity
 title: WinRAR nag patch
 status: mature
-created: 2026-12-29
-updated: 2026-12-29
+created: 2026-12-13
+updated: 2026-12-13
 tags:
   - reverse-engineering
   - windows

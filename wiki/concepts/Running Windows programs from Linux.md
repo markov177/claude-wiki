@@ -2,8 +2,8 @@
 type: concept
 title: Running Windows programs from Linux
 status: mature
-created: 2026-12-29
-updated: 2026-12-29
+created: 2026-12-11
+updated: 2026-12-27
 tags:
   - windows
   - vm

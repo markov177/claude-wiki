@@ -2,7 +2,7 @@
 type: concept
 title: Tkinter with uv's Python
 status: mature
-created: 2026-12-29
+created: 2026-12-09
 updated: 2026-12-29
 tags:
   - linux

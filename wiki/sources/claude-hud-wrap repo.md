@@ -2,8 +2,8 @@
 type: source
 title: claude-hud-wrap repo
 status: active
-created: 2026-12-29
-updated: 2026-12-29
+created: 2026-12-14
+updated: 2026-12-23
 tags:
   - source
   - claude-code

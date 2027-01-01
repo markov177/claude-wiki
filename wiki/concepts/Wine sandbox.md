@@ -2,8 +2,8 @@
 type: concept
 title: Wine sandbox
 status: mature
-created: 2026-12-29
-updated: 2026-12-29
+created: 2026-12-23
+updated: 2026-12-23
 tags:
   - wine
   - sandbox

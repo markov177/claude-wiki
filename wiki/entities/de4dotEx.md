@@ -2,8 +2,8 @@
 type: entity
 title: de4dotEx
 status: mature
-created: 2026-12-29
-updated: 2026-12-29
+created: 2026-12-23
+updated: 2026-12-23
 tags:
   - reverse-engineering
   - dotnet

@@ -2,8 +2,8 @@
 type: source
 title: win11 notes
 status: active
-created: 2026-12-29
-updated: 2026-12-29
+created: 2026-12-09
+updated: 2026-12-27
 tags:
   - source
   - windows

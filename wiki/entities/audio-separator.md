@@ -2,7 +2,7 @@
 type: entity
 title: audio-separator
 status: developing
-created: 2026-12-29
+created: 2026-12-09
 updated: 2026-12-29
 tags:
   - linux

@@ -2,8 +2,8 @@
 type: source
 title: Vibecoding studies
 status: active
-created: 2026-12-29
-updated: 2026-12-29
+created: 2026-12-12
+updated: 2026-12-13
 tags:
   - source
   - vibecoding

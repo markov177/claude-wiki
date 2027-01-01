@@ -2,8 +2,8 @@
 type: entity
 title: pmscan
 status: mature
-created: 2026-12-29
-updated: 2026-12-29
+created: 2026-12-14
+updated: 2026-12-27
 tags:
   - linux
   - kernel-module

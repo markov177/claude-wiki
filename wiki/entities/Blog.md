@@ -2,7 +2,7 @@
 type: entity
 title: Blog
 status: mature
-created: 2026-12-29
+created: 2026-12-17
 updated: 2026-12-29
 tags:
   - blog

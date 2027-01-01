@@ -2,8 +2,8 @@
 type: concept
 title: Building Windows C++ on Linux
 status: mature
-created: 2026-12-29
-updated: 2026-12-29
+created: 2026-11-22
+updated: 2026-11-22
 tags:
   - wine
   - build

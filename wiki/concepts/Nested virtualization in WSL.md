@@ -2,8 +2,8 @@
 type: concept
 title: Nested virtualization in WSL
 status: mature
-created: 2026-12-29
-updated: 2026-12-29
+created: 2026-12-11
+updated: 2026-12-12
 tags:
   - windows
   - wsl

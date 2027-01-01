@@ -2,8 +2,8 @@
 type: concept
 title: Signs of AI-generated code
 status: mature
-created: 2026-12-29
-updated: 2026-12-29
+created: 2026-12-12
+updated: 2026-12-13
 tags:
   - vibecoding
   - code-review

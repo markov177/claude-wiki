@@ -2,8 +2,8 @@
 type: source
 title: g502-hub session
 status: active
-created: 2026-12-29
-updated: 2026-12-29
+created: 2026-12-27
+updated: 2026-12-28
 tags:
   - source
   - x11

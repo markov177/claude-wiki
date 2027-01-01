@@ -2,8 +2,8 @@
 type: concept
 title: Executable self-check
 status: mature
-created: 2026-12-29
-updated: 2026-12-29
+created: 2026-12-23
+updated: 2026-12-23
 tags:
   - reverse-engineering
   - dotnet

@@ -2,8 +2,8 @@
 type: concept
 title: virtiofsd crash
 status: mature
-created: 2026-12-29
-updated: 2026-12-29
+created: 2026-12-09
+updated: 2026-12-10
 tags:
   - windows
   - vm

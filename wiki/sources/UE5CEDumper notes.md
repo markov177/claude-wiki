@@ -2,8 +2,8 @@
 type: source
 title: UE5CEDumper notes
 status: active
-created: 2026-12-29
-updated: 2026-12-29
+created: 2026-11-17
+updated: 2026-12-28
 tags:
   - source
   - unreal
